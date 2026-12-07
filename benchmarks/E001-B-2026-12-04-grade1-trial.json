@@ -1,0 +1,159 @@
+{
+  "branch": "E001-B",
+  "grade": 1,
+  "advance_to_grade_2": false,
+  "knowledge_hash": "7f110e20b1ea45d3b08ac536b5b32b95ac3d3a38588cc3cf86ef2c9fa6953a2a",
+  "exams": {
+    "chinese": {
+      "subject": "chinese",
+      "score": 20,
+      "eligible_points": 64,
+      "excluded_points": 36,
+      "full_paper_points": 100,
+      "scoring_basis": "用原卷逐空分值及可读参考答案；公开答案未覆盖的合格题按原卷和原文人工复核。标点、重排等无法绑定的已学技能记空白，不给分。",
+      "section_scores": {
+        "卷面": {
+          "points": 0,
+          "maximum": 3,
+          "excluded_points": 3,
+          "excluded": 1
+        },
+        "辨音": {
+          "points": 4,
+          "maximum": 10,
+          "excluded_points": 2,
+          "blank": 4,
+          "correct": 4,
+          "excluded": 2
+        },
+        "拼音写字": {
+          "points": 14,
+          "maximum": 20,
+          "excluded_points": 0,
+          "blank": 4,
+          "correct": 10,
+          "partial": 1
+        },
+        "标点与表达": {
+          "points": 0,
+          "maximum": 6,
+          "excluded_points": 0,
+          "blank": 5
+        },
+        "课内积累": {
+          "points": 0,
+          "maximum": 7,
+          "excluded_points": 7,
+          "excluded": 1
+        },
+        "交际与句式": {
+          "points": 0,
+          "maximum": 12,
+          "excluded_points": 6,
+          "excluded": 2,
+          "blank": 3
+        },
+        "字词积累": {
+          "points": 0,
+          "maximum": 14,
+          "excluded_points": 8,
+          "excluded": 3,
+          "blank": 3
+        },
+        "阅读·自己去吧": {
+          "points": 2,
+          "maximum": 16,
+          "excluded_points": 4,
+          "blank": 10,
+          "correct": 1,
+          "excluded": 2
+        },
+        "阅读·会飞的枯叶": {
+          "points": 0,
+          "maximum": 12,
+          "excluded_points": 6,
+          "blank": 5,
+          "excluded": 3
+        }
+      },
+      "answer_sheet_sha256": "97bd43602d1238155194f1dcd6d9c6de4072750d97d49936d048ba585b2148b8",
+      "rubric_sha256": "b1808a558e2b5032956f9c69447cceee49a99fcbd10e29b5eb6b7c786b42ce81",
+      "paper": {
+        "title": "杭州市滨江区一年级下册语文期末测试卷",
+        "source": "https://www.xxsj.org/sjdetail/96044.html",
+        "points": 100,
+        "school_year_as_indexed": "2023–2024"
+      }
+    },
+    "math": {
+      "subject": "math",
+      "score": 40,
+      "eligible_points": 74,
+      "excluded_points": 26,
+      "full_paper_points": 100,
+      "scoring_basis": "使用原题总分和每空原分。公开答案只给到观察部分。竖式按正确数值1分、正确数位过程2分，应用按正确列式和数值，人工核对；文字图标按原标签转写。",
+      "section_scores": {
+        "填空": {
+          "points": 15,
+          "maximum": 31,
+          "excluded_points": 10,
+          "excluded": 4,
+          "blank": 4,
+          "correct": 11
+        },
+        "选择": {
+          "points": 1,
+          "maximum": 5,
+          "excluded_points": 2,
+          "blank": 2,
+          "correct": 1,
+          "excluded": 2
+        },
+        "计算": {
+          "points": 24,
+          "maximum": 30,
+          "excluded_points": 6,
+          "correct": 16,
+          "excluded": 1
+        },
+        "观察": {
+          "points": 0,
+          "maximum": 8,
+          "excluded_points": 8,
+          "excluded": 2
+        },
+        "应用": {
+          "points": 0,
+          "maximum": 26,
+          "excluded_points": 0,
+          "blank": 6
+        }
+      },
+      "answer_sheet_sha256": "f623983c731bb1f61c8a375d48b3a38fd46883c4961294b6e69114889908f1d3",
+      "rubric_sha256": "f2cd8b71c7d0f8ae0432e39078c2560599dfc1c61495730a5d6450dbf1244104",
+      "paper": {
+        "title": "江山市期末统考卷 一年级（下）数学（B）",
+        "source": "https://www.xxsj.org/sjdetail/98025.html",
+        "points": 100,
+        "school_year_as_indexed": "2023–2024"
+      }
+    }
+  },
+  "coverage_and_isolation": {
+    "mode": "文字试卷，保留已授概念的迁移题，未具备作答入口的范围内题照样计零。",
+    "math_picture_policy": "纯图21分剔除；价签和对白保持数值、绑定对象和干扰条件转写。",
+    "handwriting": "语文卷面书写不评分。拼音写字得分衡量字形选择，不衡量手写。",
+    "business_logic": "简单数学记号绑定到冻结操作。应用题整段送给冻结模型，人工不拆题、不代选运算。",
+    "external_papers_used_in_training": false,
+    "learning_locked": true,
+    "teacher_called": false,
+    "llm_answered": false,
+    "recursion_updates": false,
+    "replay_byte_identical": true
+  },
+  "key_findings": [
+    "语文辨音4/8，拼音写字14/20。阅读2/18，来自音序查字。内嵌直接引语使段落与后续信息定位失败。",
+    "数学口算和竖式24/24，应用0/26。角色对白、价签选条件和数量回指未能绑定到已有加减规则。"
+  ],
+  "note": "Original scope and scores preserved; excluded points not re-scored. Original third-party exam texts not redistributed."
+}

@@ -1,0 +1,23 @@
+{
+  "E002_goal_free": {
+    "result_byte_identical": true,
+    "result_sha256": "705b429441c8708a0e1fbd8a216540125623d44b2fb79225b70afac431e40dff",
+    "archive": "experiments/E002/archive/result.json"
+  },
+  "E003_rule_recursion": {
+    "result_byte_identical": true,
+    "result_sha256": "087c7cc6c448b8fc9ab0c705eb08abb224290027730bf7768a2d175f2de9d894",
+    "archive": "experiments/E003/archive/rule-recursion/result.json"
+  },
+  "E003_initial_rule_inquiry": {
+    "result_byte_identical": true,
+    "result_sha256": "8424ae7811ef42f5e2c9c0637c0c4071b8a7978927f220df5db1781b7d58b017",
+    "archive": "experiments/E003/archive/initial-rule-inquiry/result.json"
+  },
+  "frozen_relation_unit_tests": {
+    "passed": 9,
+    "total": 9
+  },
+  "evaluation_scope": "Local replay of frozen synthetic studies by this preparation session; not independent external research replication. E001-B historical 805 tests are not replayed in this preview.",
+  "python": "3.14.4"
+}

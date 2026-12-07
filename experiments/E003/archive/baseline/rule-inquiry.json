@@ -1,0 +1,4340 @@
+{
+  "status": "unverified",
+  "episodes": [
+    {
+      "seed": 37,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n018",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n017",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n018",
+                "predicate": "NEXT",
+                "object": "n017",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n017",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n015",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n017",
+                "predicate": "NEXT",
+                "object": "n015",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n015",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n005",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n015",
+                "predicate": "NEXT",
+                "object": "n005",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n005",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n000",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-4",
+              "claim": {
+                "subject": "n005",
+                "predicate": "NEXT",
+                "object": "n000",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n000",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n012",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-5",
+              "claim": {
+                "subject": "n000",
+                "predicate": "NEXT",
+                "object": "n012",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "d7eeefcfe2ad6bcc11847438ef722b243dd9003dc13bd17602ae5cf08bab2b20",
+              "target": {
+                "kind": "relation",
+                "subject": "n018",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n018"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n018"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "d7eeefcfe2ad6bcc11847438ef722b243dd9003dc13bd17602ae5cf08bab2b20",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n018",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n018"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n018",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n017",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n018",
+                    "predicate": "NEXT",
+                    "object": "n017",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n018",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n017",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n018",
+                    "predicate": "NEXT",
+                    "object": "n017",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "20f8e029dd2fa29b6b6bcf577577bd7ec8fd115790c9eba38263fcb27d41673a",
+              "target": {
+                "kind": "relation",
+                "subject": "n017",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n017"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n017"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "20f8e029dd2fa29b6b6bcf577577bd7ec8fd115790c9eba38263fcb27d41673a",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n017",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n017"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n017",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n015",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n017",
+                    "predicate": "NEXT",
+                    "object": "n015",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n017",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n015",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n017",
+                    "predicate": "NEXT",
+                    "object": "n015",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "3189ada869f71ba8bc5f9a93ae3526624cfaced3e21b87fe4d8aad67ee26b02d",
+              "target": {
+                "kind": "relation",
+                "subject": "n015",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n015"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n015"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "3189ada869f71ba8bc5f9a93ae3526624cfaced3e21b87fe4d8aad67ee26b02d",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n015",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n015"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n015",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n005",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n015",
+                    "predicate": "NEXT",
+                    "object": "n005",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n015",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n005",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n015",
+                    "predicate": "NEXT",
+                    "object": "n005",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "30f2ad65701c8ebbaac3679babcff117795aa3b6a4dfe26879a44accf372b373",
+              "target": {
+                "kind": "relation",
+                "subject": "n005",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n005"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n005"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "30f2ad65701c8ebbaac3679babcff117795aa3b6a4dfe26879a44accf372b373",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n005",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n005"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n005",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n005",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n005",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n005",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "6fec29ad70d4630c74418174f9aabe4dda2dacd56d0ea39e8782ae2b0d968201",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.4",
+                  "use": "exposes_subject",
+                  "referent": "n000"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "6fec29ad70d4630c74418174f9aabe4dda2dacd56d0ea39e8782ae2b0d968201",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n000",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n012",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n000",
+                    "predicate": "NEXT",
+                    "object": "n012",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n000",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n012",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n000",
+                    "predicate": "NEXT",
+                    "object": "n012",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "16be27e69aab943a2ef1b623be4661507c9643bd19e62b42cfa5879c8fffe386",
+              "target": {
+                "kind": "relation",
+                "subject": "n012",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n012"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.5",
+                  "use": "exposes_subject",
+                  "referent": "n012"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "16be27e69aab943a2ef1b623be4661507c9643bd19e62b42cfa5879c8fffe386",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n012",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n012"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 6
+      },
+      "proposed_kinds": {
+        "relation": 5
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n008",
+        "predicate": "REACHES",
+        "object": "n017",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    },
+    {
+      "seed": 73,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n013",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n011",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n013",
+                "predicate": "NEXT",
+                "object": "n011",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n011",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n019",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n011",
+                "predicate": "NEXT",
+                "object": "n019",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n019",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n021",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n019",
+                "predicate": "NEXT",
+                "object": "n021",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n021",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n010",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-4",
+              "claim": {
+                "subject": "n021",
+                "predicate": "NEXT",
+                "object": "n010",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n010",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n020",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-5",
+              "claim": {
+                "subject": "n010",
+                "predicate": "NEXT",
+                "object": "n020",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n020",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n000",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-6",
+              "claim": {
+                "subject": "n020",
+                "predicate": "NEXT",
+                "object": "n000",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "1a8f2e96643d18abab456ebcbf06fa6aa329aa3fede5f7cff19598f145b24b60",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n013"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "1a8f2e96643d18abab456ebcbf06fa6aa329aa3fede5f7cff19598f145b24b60",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "db2b0ec768d08ebdab1ced3c19d55d63f7a0a2feff9fbc30b4b0db6a8e3c84c0",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n011"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "db2b0ec768d08ebdab1ced3c19d55d63f7a0a2feff9fbc30b4b0db6a8e3c84c0",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n011",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n019",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n011",
+                    "predicate": "NEXT",
+                    "object": "n019",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n011",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n019",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n011",
+                    "predicate": "NEXT",
+                    "object": "n019",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "c8b9a0e8d2185017571f3dff6a7d6d2948a84e14bc7c13141534dad14bf468bb",
+              "target": {
+                "kind": "relation",
+                "subject": "n019",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n019"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n019"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "c8b9a0e8d2185017571f3dff6a7d6d2948a84e14bc7c13141534dad14bf468bb",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n019",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n019"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n019",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n021",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n019",
+                    "predicate": "NEXT",
+                    "object": "n021",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n019",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n021",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n019",
+                    "predicate": "NEXT",
+                    "object": "n021",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "fc6af335b734c1a782e6302deb806cf025329f26cf515751bc1e02e9c18ca1fb",
+              "target": {
+                "kind": "relation",
+                "subject": "n021",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n021"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n021"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "fc6af335b734c1a782e6302deb806cf025329f26cf515751bc1e02e9c18ca1fb",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n021",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n021"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n021",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n010",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n021",
+                    "predicate": "NEXT",
+                    "object": "n010",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n021",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n010",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n021",
+                    "predicate": "NEXT",
+                    "object": "n010",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "456c98f674976489d2fb6172d2c89a04c6cc1a24d8c31bca73cdc4bd395c07ba",
+              "target": {
+                "kind": "relation",
+                "subject": "n010",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n010"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.4",
+                  "use": "exposes_subject",
+                  "referent": "n010"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "456c98f674976489d2fb6172d2c89a04c6cc1a24d8c31bca73cdc4bd395c07ba",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n010",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n010"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n010",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n020",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n010",
+                    "predicate": "NEXT",
+                    "object": "n020",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n010",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n020",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n010",
+                    "predicate": "NEXT",
+                    "object": "n020",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "89e5047807f196648c67270b5f63d3bd91e3dff197b347763895d6af11aa87e2",
+              "target": {
+                "kind": "relation",
+                "subject": "n020",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n020"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.5",
+                  "use": "exposes_subject",
+                  "referent": "n020"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "89e5047807f196648c67270b5f63d3bd91e3dff197b347763895d6af11aa87e2",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n020",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n020"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n020",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-6",
+                  "claim": {
+                    "subject": "n020",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n020",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-6",
+                  "claim": {
+                    "subject": "n020",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "928c77b9963d6f66ea00ebf286425f4c77cfb55e0803e1ebae18b1f6cb468183",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.6",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.6",
+                  "use": "exposes_subject",
+                  "referent": "n000"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "928c77b9963d6f66ea00ebf286425f4c77cfb55e0803e1ebae18b1f6cb468183",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.6",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 7,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 7,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 7
+      },
+      "proposed_kinds": {
+        "relation": 6
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n004",
+        "predicate": "REACHES",
+        "object": "n011",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    },
+    {
+      "seed": 109,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n013",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n006",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n013",
+                "predicate": "NEXT",
+                "object": "n006",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n006",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n002",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n006",
+                "predicate": "NEXT",
+                "object": "n002",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n002",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n011",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n002",
+                "predicate": "NEXT",
+                "object": "n011",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "d7c7a92806aa44d1b6adc2d8cb881a144a4038e891fb52fe6c974d686106b88c",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n013"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "d7c7a92806aa44d1b6adc2d8cb881a144a4038e891fb52fe6c974d686106b88c",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n006",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n006",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n006",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n006",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "55b11ef4cff8e06db58e94ff1bcddf5458f13d61a1bfcc222cdf70247a149c32",
+              "target": {
+                "kind": "relation",
+                "subject": "n006",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n006"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n006"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "55b11ef4cff8e06db58e94ff1bcddf5458f13d61a1bfcc222cdf70247a149c32",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n006",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n006"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n006",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n002",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n006",
+                    "predicate": "NEXT",
+                    "object": "n002",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n006",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n002",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n006",
+                    "predicate": "NEXT",
+                    "object": "n002",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "29f1a409e3217d4364b1b5c09634157a9a62ae88781a8a873e250377a4be2966",
+              "target": {
+                "kind": "relation",
+                "subject": "n002",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n002"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n002"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "29f1a409e3217d4364b1b5c09634157a9a62ae88781a8a873e250377a4be2966",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n002",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n002"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n002",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n002",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n002",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n002",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "6682569a55bfdf587a339829bd4e8ac030de30486b6371a571edbbd3cb046791",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n011"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "6682569a55bfdf587a339829bd4e8ac030de30486b6371a571edbbd3cb046791",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 4
+      },
+      "proposed_kinds": {
+        "relation": 3
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n000",
+        "predicate": "REACHES",
+        "object": "n006",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    },
+    {
+      "seed": 151,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n005",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n016",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n005",
+                "predicate": "NEXT",
+                "object": "n016",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n016",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n000",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n016",
+                "predicate": "NEXT",
+                "object": "n000",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n000",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n023",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n000",
+                "predicate": "NEXT",
+                "object": "n023",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n023",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n017",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-4",
+              "claim": {
+                "subject": "n023",
+                "predicate": "NEXT",
+                "object": "n017",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n017",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n008",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-5",
+              "claim": {
+                "subject": "n017",
+                "predicate": "NEXT",
+                "object": "n008",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "689f031a1c9e94e6eb44d248cf9fe897287f75a4a3457e2fed4428c75b9754aa",
+              "target": {
+                "kind": "relation",
+                "subject": "n005",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n005"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n005"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "689f031a1c9e94e6eb44d248cf9fe897287f75a4a3457e2fed4428c75b9754aa",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n005",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n005"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n005",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n016",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n005",
+                    "predicate": "NEXT",
+                    "object": "n016",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n005",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n016",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n005",
+                    "predicate": "NEXT",
+                    "object": "n016",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "4bcb1eb027c84de09664b55dade65ce5374b06f6fc1617ae1334dd7b4f6282bb",
+              "target": {
+                "kind": "relation",
+                "subject": "n016",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n016"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n016"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "4bcb1eb027c84de09664b55dade65ce5374b06f6fc1617ae1334dd7b4f6282bb",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n016",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n016"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n016",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n016",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n016",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n000",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n016",
+                    "predicate": "NEXT",
+                    "object": "n000",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "9842cb8b45374da73c9c0429c595856e7cc72cc34557d826eda846c983a1fb60",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n000"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "9842cb8b45374da73c9c0429c595856e7cc72cc34557d826eda846c983a1fb60",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n000",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n000"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n000",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n023",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n000",
+                    "predicate": "NEXT",
+                    "object": "n023",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n000",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n023",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n000",
+                    "predicate": "NEXT",
+                    "object": "n023",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "8e24dc07653b0e6a076b54254319ebf7f1f09cdbc66c5d7c61bfde5afbd1671c",
+              "target": {
+                "kind": "relation",
+                "subject": "n023",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n023"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n023"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "8e24dc07653b0e6a076b54254319ebf7f1f09cdbc66c5d7c61bfde5afbd1671c",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n023",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n023"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n023",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n017",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n023",
+                    "predicate": "NEXT",
+                    "object": "n017",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n023",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n017",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n023",
+                    "predicate": "NEXT",
+                    "object": "n017",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "140d0ae316780cf6f1448d21d5fbddcaa423a9a1bf91b6be4b5ed90ff67db039",
+              "target": {
+                "kind": "relation",
+                "subject": "n017",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n017"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.4",
+                  "use": "exposes_subject",
+                  "referent": "n017"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "140d0ae316780cf6f1448d21d5fbddcaa423a9a1bf91b6be4b5ed90ff67db039",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n017",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n017"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n017",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n008",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n017",
+                    "predicate": "NEXT",
+                    "object": "n008",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n017",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n008",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n017",
+                    "predicate": "NEXT",
+                    "object": "n008",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "661549361cb302cf04ed0d65b0ccc760ae9eb31efdc916899b2fa044ed5853d2",
+              "target": {
+                "kind": "relation",
+                "subject": "n008",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n008"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.5",
+                  "use": "exposes_subject",
+                  "referent": "n008"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "661549361cb302cf04ed0d65b0ccc760ae9eb31efdc916899b2fa044ed5853d2",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n008",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n008"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 6
+      },
+      "proposed_kinds": {
+        "relation": 5
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n010",
+        "predicate": "REACHES",
+        "object": "n016",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    },
+    {
+      "seed": 197,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n014",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n013",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n014",
+                "predicate": "NEXT",
+                "object": "n013",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n013",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n010",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n013",
+                "predicate": "NEXT",
+                "object": "n010",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n010",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n011",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n010",
+                "predicate": "NEXT",
+                "object": "n011",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n011",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n020",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-4",
+              "claim": {
+                "subject": "n011",
+                "predicate": "NEXT",
+                "object": "n020",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n020",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n021",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-5",
+              "claim": {
+                "subject": "n020",
+                "predicate": "NEXT",
+                "object": "n021",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n021",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n008",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-6",
+              "claim": {
+                "subject": "n021",
+                "predicate": "NEXT",
+                "object": "n008",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "695690ebef46ed228c57d4fc46bd31a653201ab566dcb5b2d693918fff0a9481",
+              "target": {
+                "kind": "relation",
+                "subject": "n014",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n014"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n014"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "695690ebef46ed228c57d4fc46bd31a653201ab566dcb5b2d693918fff0a9481",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n014",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n014"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n014",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n013",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n014",
+                    "predicate": "NEXT",
+                    "object": "n013",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n014",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n013",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n014",
+                    "predicate": "NEXT",
+                    "object": "n013",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "e2d29118c8f4a17ef7286e753ca144046cc3fd6fc898ce349e861d55315f604e",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n013"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "e2d29118c8f4a17ef7286e753ca144046cc3fd6fc898ce349e861d55315f604e",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n013",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n013"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n010",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n010",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n013",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n010",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n013",
+                    "predicate": "NEXT",
+                    "object": "n010",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "39a31d93883df759f2d35de7dbce8cbe1f507c8b36115f372686439ed952051b",
+              "target": {
+                "kind": "relation",
+                "subject": "n010",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n010"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n010"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "39a31d93883df759f2d35de7dbce8cbe1f507c8b36115f372686439ed952051b",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n010",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n010"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n010",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n010",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n010",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n011",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n010",
+                    "predicate": "NEXT",
+                    "object": "n011",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "660b68537b1241d0fd1c40e6ce5ed067ae4be3d75a9e86787746d169cf059bef",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n011"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "660b68537b1241d0fd1c40e6ce5ed067ae4be3d75a9e86787746d169cf059bef",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n011",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n011"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n011",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n020",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n011",
+                    "predicate": "NEXT",
+                    "object": "n020",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n011",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n020",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n011",
+                    "predicate": "NEXT",
+                    "object": "n020",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "6c1cf09775ea723d294fdc4d4645261bfb31c1d87cc0046b91c1437e1945e1b2",
+              "target": {
+                "kind": "relation",
+                "subject": "n020",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n020"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.4",
+                  "use": "exposes_subject",
+                  "referent": "n020"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "6c1cf09775ea723d294fdc4d4645261bfb31c1d87cc0046b91c1437e1945e1b2",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n020",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n020"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n020",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n021",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n020",
+                    "predicate": "NEXT",
+                    "object": "n021",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n020",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n021",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-5",
+                  "claim": {
+                    "subject": "n020",
+                    "predicate": "NEXT",
+                    "object": "n021",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "fc0235ac1457476a436bba25f604f769ec1507a995df30ae96ebcca2c5435608",
+              "target": {
+                "kind": "relation",
+                "subject": "n021",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n021"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.5",
+                  "use": "exposes_subject",
+                  "referent": "n021"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "fc0235ac1457476a436bba25f604f769ec1507a995df30ae96ebcca2c5435608",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n021",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.5",
+                    "use": "exposes_subject",
+                    "referent": "n021"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n021",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n008",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-6",
+                  "claim": {
+                    "subject": "n021",
+                    "predicate": "NEXT",
+                    "object": "n008",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n021",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n008",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-6",
+                  "claim": {
+                    "subject": "n021",
+                    "predicate": "NEXT",
+                    "object": "n008",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 6,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "4505ded793ed95cc201ceb799d466e18c94eb2d1404a4dfb39ea933f5d949cf6",
+              "target": {
+                "kind": "relation",
+                "subject": "n008",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.6",
+                    "use": "exposes_subject",
+                    "referent": "n008"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.6",
+                  "use": "exposes_subject",
+                  "referent": "n008"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "4505ded793ed95cc201ceb799d466e18c94eb2d1404a4dfb39ea933f5d949cf6",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n008",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.6",
+                    "use": "exposes_subject",
+                    "referent": "n008"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 7,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 7,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 7
+      },
+      "proposed_kinds": {
+        "relation": 6
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n019",
+        "predicate": "REACHES",
+        "object": "n013",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    },
+    {
+      "seed": 241,
+      "learned_facts": [
+        {
+          "kind": "relation",
+          "subject": "n018",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n015",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-1",
+              "claim": {
+                "subject": "n018",
+                "predicate": "NEXT",
+                "object": "n015",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n015",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n001",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-2",
+              "claim": {
+                "subject": "n015",
+                "predicate": "NEXT",
+                "object": "n001",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n001",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n012",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-3",
+              "claim": {
+                "subject": "n001",
+                "predicate": "NEXT",
+                "object": "n012",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "relation",
+          "subject": "n012",
+          "predicate": "NEXT",
+          "scope": {},
+          "object": "n006",
+          "polarity": true,
+          "evidence": [
+            {
+              "kind": "observation",
+              "source_id": "synthetic-query-4",
+              "claim": {
+                "subject": "n012",
+                "predicate": "NEXT",
+                "object": "n006",
+                "scope": {},
+                "polarity": true
+              }
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "c82813dfe67b420341ea60cf63f1b12b5be19679b560b020bdb7363e81b90cfa",
+              "target": {
+                "kind": "relation",
+                "subject": "n018",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n018"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "initial.edge",
+                  "use": "exposes_subject",
+                  "referent": "n018"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "c82813dfe67b420341ea60cf63f1b12b5be19679b560b020bdb7363e81b90cfa",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n018",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "initial.edge",
+                    "use": "exposes_subject",
+                    "referent": "n018"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n018",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n015",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n018",
+                    "predicate": "NEXT",
+                    "object": "n015",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n018",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n015",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-1",
+                  "claim": {
+                    "subject": "n018",
+                    "predicate": "NEXT",
+                    "object": "n015",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 1,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "4d11ae443570ba9323754f6dad3469a5efd371e045e51beee78a597ba3f70f39",
+              "target": {
+                "kind": "relation",
+                "subject": "n015",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n015"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.1",
+                  "use": "exposes_subject",
+                  "referent": "n015"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "4d11ae443570ba9323754f6dad3469a5efd371e045e51beee78a597ba3f70f39",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n015",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.1",
+                    "use": "exposes_subject",
+                    "referent": "n015"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n015",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n001",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n015",
+                    "predicate": "NEXT",
+                    "object": "n001",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n015",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n001",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-2",
+                  "claim": {
+                    "subject": "n015",
+                    "predicate": "NEXT",
+                    "object": "n001",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 2,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "8ee3fd308c664f1443ef7bd4467cb7a2b1cf2c2884ff8dde524d29b958552d00",
+              "target": {
+                "kind": "relation",
+                "subject": "n001",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n001"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.2",
+                  "use": "exposes_subject",
+                  "referent": "n001"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "8ee3fd308c664f1443ef7bd4467cb7a2b1cf2c2884ff8dde524d29b958552d00",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n001",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.2",
+                    "use": "exposes_subject",
+                    "referent": "n001"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n001",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n012",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n001",
+                    "predicate": "NEXT",
+                    "object": "n012",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n001",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n012",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-3",
+                  "claim": {
+                    "subject": "n001",
+                    "predicate": "NEXT",
+                    "object": "n012",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 3,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "9a8a87d8e358ee6f697fe65a47aaf9e64915e02d4a8f361001cb0ca75b96c944",
+              "target": {
+                "kind": "relation",
+                "subject": "n012",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n012"
+                  }
+                ]
+              },
+              "status": "evidence_available",
+              "basis": [
+                {
+                  "fact_id": "observed.3",
+                  "use": "exposes_subject",
+                  "referent": "n012"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "9a8a87d8e358ee6f697fe65a47aaf9e64915e02d4a8f361001cb0ca75b96c944",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n012",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.3",
+                    "use": "exposes_subject",
+                    "referent": "n012"
+                  }
+                ]
+              },
+              "status": "evidence_available"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [
+            {
+              "kind": "relation",
+              "subject": "n012",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n006",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n012",
+                    "predicate": "NEXT",
+                    "object": "n006",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "proposed_changes": [
+            {
+              "kind": "relation",
+              "subject": "n012",
+              "predicate": "NEXT",
+              "scope": {},
+              "object": "n006",
+              "polarity": true,
+              "evidence": [
+                {
+                  "kind": "observation",
+                  "source_id": "synthetic-query-4",
+                  "claim": {
+                    "subject": "n012",
+                    "predicate": "NEXT",
+                    "object": "n006",
+                    "scope": {},
+                    "polarity": true
+                  }
+                }
+              ]
+            }
+          ],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 4,
+          "pending_count": 0
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [
+            {
+              "id": "8ebe4a2a0d1361e03a321a1925d2bff47eac0ba850c73607527367e8c20ffb5c",
+              "target": {
+                "kind": "relation",
+                "subject": "n006",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n006"
+                  }
+                ]
+              },
+              "status": "unverified",
+              "basis": [
+                {
+                  "fact_id": "observed.4",
+                  "use": "exposes_subject",
+                  "referent": "n006"
+                }
+              ],
+              "world_fact": false
+            }
+          ],
+          "questions": [
+            {
+              "hypothesis_id": "8ebe4a2a0d1361e03a321a1925d2bff47eac0ba850c73607527367e8c20ffb5c",
+              "kind": "relation",
+              "target": {
+                "kind": "relation",
+                "subject": "n006",
+                "predicate": "NEXT",
+                "scope": {},
+                "query": "object",
+                "basis": [
+                  {
+                    "fact_id": "observed.4",
+                    "use": "exposes_subject",
+                    "referent": "n006"
+                  }
+                ]
+              },
+              "status": "awaiting_evidence"
+            }
+          ],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 1,
+          "candidate_checks": 1,
+          "repeated_candidates": 0,
+          "status": "budget_exhausted",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 1
+        },
+        {
+          "version": "curiosity-0.2",
+          "hypotheses": [],
+          "questions": [],
+          "verified_applications": [],
+          "verified_changes": [],
+          "proposed_changes": [],
+          "processed": 0,
+          "candidate_checks": 1,
+          "repeated_candidates": 1,
+          "status": "waiting",
+          "learning_locked": false,
+          "evidence_adapter": "host_verifier",
+          "tracked_count": 5,
+          "pending_count": 1
+        }
+      ],
+      "hypothesis_kinds": {
+        "relation": 5
+      },
+      "proposed_kinds": {
+        "relation": 4
+      },
+      "rule_count_after": 0,
+      "probe": {
+        "subject": "n009",
+        "predicate": "REACHES",
+        "object": "n015",
+        "scope": {}
+      },
+      "same_facts_control": {
+        "without_rule": "unknown",
+        "with_declared_rule": "supported"
+      }
+    }
+  ],
+  "verified_new_facts": 29,
+  "new_rule_candidates": 0,
+  "new_rules_learned": 0,
+  "existing_mechanism": "现有求知前沿提出具体关系事实和语言应用，也可为已有规则留下反例。",
+  "validation_evidence_required": "不提供目标规则，从观察自主产生规则候选；由独立世界验证和反例筛选；固定事实消融规则后，迁移能力随规则变化。"
+}

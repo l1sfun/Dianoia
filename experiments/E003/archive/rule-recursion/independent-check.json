@@ -1,0 +1,8 @@
+{
+  "worlds": 12,
+  "round_traces_verified": 162,
+  "transfer_checks_verified": 324,
+  "original_trace_sha256": "e1edbed3f87d0be61aa11775eb3c9840cdb877fc4a81ea789091271311986c6e",
+  "audit_script_sha256": "e8de97665720cd15e67854ae0e261347bfade0a586a4e4dbaefbdf4389e82108",
+  "scope": "同一工作区内以独立候选枚举、证据连接和闭包代码复算冻结数据。没有外部研究组复现。"
+}

@@ -1,0 +1,34 @@
+{
+  "sources_sha256": {
+    "symbolic_relations.py": "2b57e0b5005d881f32777f11182fac9cd6a2ac8ed8a2664e7c3ee0a96143286b",
+    "deferred_relations.py": "52c5ecd7706763298f620aa235d26b3d9cf7033a5700ab351791f742676e40a2",
+    "symbolic_rule_inquiry.py": "49f5f546fe60ff5af9189540b74b48ade809191caa081a16f9a1719d140b7c15",
+    "symbolic_rule_inquiry_study.py": "ce53ce5453994d09dad1a0dfb19064f1ab39fef95205ded8ec98c9c83e22f388",
+    "symbolic_rule_recursion_study.py": "47064cb0b89dc178ab3d373c3b10c479eb5af27ba14dea12a920470c667c2649"
+  },
+  "inputs_sha256": {
+    "discovery.json": "fd4852337e6c97b9215e0c858884c694acce58bee93b73ede6f25d4ac1b70f73",
+    "verification.private.json": "97256cefd953d75805a7e80e9e2922928ff2b87d71557db4dfb3dec0ce66d93a",
+    "transfer.private.json": "6cd237096fd69f5656a2e4f77148797a0aff83b3f6282ffccf770cc7e62ed3e6",
+    "targets.private.json": "dcc8785e4d55279624a8f0778327d15986b62ae215bcb7243a4cf98424017611"
+  },
+  "previous_experiment_sha256": "8424ae7811ef42f5e2c9c0637c0c4071b8a7978927f220df5db1781b7d58b017",
+  "seeds": [
+    167,
+    289,
+    419,
+    557,
+    719,
+    953
+  ],
+  "rounds": 3,
+  "rule_verifier_budget_per_round": 64,
+  "discovery_prior": "已有一/二前提、最多三个共享变量的候选生成器。定时探索三轮，无目标谓词、问题或规则。",
+  "isolation": "仅以真实观察与带推导证据的临时结论生成候选。独立验证的前提和结论都来自验证世界的直接记录。",
+  "controls": [
+    "固定初始观察视图",
+    "屏蔽并恢复首轮新规则",
+    "屏蔽第二轮新规则",
+    "独立世界提供反例"
+  ]
+}

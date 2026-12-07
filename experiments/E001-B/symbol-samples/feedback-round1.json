@@ -1,0 +1,93 @@
+{
+  "homework": [
+    {
+      "action": "hold",
+      "response": "supplement",
+      "explanation": "签字笔是书写文具，用递给表达实物交付，物品和动作的关系正确。弟是需要语境的亲属称呼；人只是类别，未指出哪位接受者。普通独立叙述中宜用具体人物或已明确关系的称呼。保留这次表达待补语境，不将弟和人永久判错。",
+      "term": "弟",
+      "usage": {
+        "meaning": "较年幼的男性同胞的相对称呼；单说弟多依赖语境",
+        "contrast": "不是固定人名"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "partial",
+        "fact": "not_asserted"
+      },
+      "basis": [
+        {
+          "kind": "imitation_homework",
+          "lesson": "e001.g1.grammar.symbol_samples_20261207.round1",
+          "model": "小禾把圆珠笔递给了小宁。",
+          "candidate": "弟把签字笔递给了人。",
+          "changes": [
+            {
+              "from": "小禾",
+              "to": "弟",
+              "roles": [
+                "subject"
+              ]
+            },
+            {
+              "from": "圆珠笔",
+              "to": "签字笔",
+              "roles": [
+                "object"
+              ],
+              "shared_learned_categories": [
+                "书写工具",
+                "书写文具",
+                "工具"
+              ]
+            },
+            {
+              "from": "小宁",
+              "to": "人",
+              "roles": [
+                "recipient"
+              ]
+            }
+          ],
+          "model_rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "e001.g1.grammar.everyday.handoff_ba_aspect",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.entity"
+          ]
+        }
+      ],
+      "candidate_id": "85cda6d08514134d7b17dce6f31a8f6edec468cc646188996e77492da4053db7",
+      "kind": "language_application"
+    }
+  ],
+  "inquiry": [
+    {
+      "action": "approve",
+      "response": "confirm",
+      "explanation": "圆珠笔属于可交付实物，引入了不同的给予者舟舟并保留接受者小宁，角色充足。假设性场景成立，不作为真实事件。",
+      "reuse": "independent_hypothetical",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "valid",
+        "fact": "not_asserted"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "basis": [
+        {
+          "kind": "teacher_review_of_inquiry",
+          "round": 1,
+          "source": "小禾把圆珠笔递给了小宁。",
+          "candidate": "舟舟把圆珠笔递给了小宁。",
+          "origin": {
+            "input": "小禾把圆珠笔递给了小宁。",
+            "use": "ordinary_classroom"
+          }
+        }
+      ],
+      "candidate_id": "7c786bad69fac45eaedc0ad57510879d061fa3b2c51015f8b95db65aaf8c187e",
+      "kind": "language_application"
+    }
+  ]
+}

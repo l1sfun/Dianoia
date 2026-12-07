@@ -1,0 +1,96 @@
+{
+  "homework": [
+    {
+      "action": "approve",
+      "response": "explain_context",
+      "explanation": "水桶是容器，可以清洗；小桥是地点。通常说在小桥上或小桥边以区分实际位置，洗水桶还需要适合清洗的空间和供水。作为明确这些条件的独立假设成立。",
+      "conditions": [
+        "小桥所指位置明确",
+        "场所有合适的清洗条件"
+      ],
+      "reuse": "independent_hypothetical",
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "conditional",
+        "fact": "not_asserted"
+      },
+      "basis": [
+        {
+          "kind": "imitation_homework",
+          "lesson": "e001.g1.grammar.symbol_samples_20261207.round2",
+          "model": "安安在院子洗了茶壶。",
+          "candidate": "文文在小桥洗了水桶。",
+          "changes": [
+            {
+              "from": "安安",
+              "to": "文文",
+              "roles": [
+                "subject"
+              ]
+            },
+            {
+              "from": "院子",
+              "to": "小桥",
+              "roles": [
+                "location"
+              ]
+            },
+            {
+              "from": "茶壶",
+              "to": "水桶",
+              "roles": [
+                "object"
+              ],
+              "shared_learned_categories": [
+                "容器"
+              ]
+            }
+          ],
+          "model_rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.transitive_change",
+            "pep.2024.g1.chinese.upper.entity"
+          ]
+        }
+      ],
+      "candidate_id": "66323fbfab2d971b59da6c01a64e3738ef8c65dc82be1812f65f31c810a91370",
+      "kind": "language_application"
+    }
+  ],
+  "inquiry": [
+    {
+      "action": "approve",
+      "response": "explain_context",
+      "explanation": "茶壶可以清洗，凉亭可以是活动地点，但不能由凉亭这个词推出有水源。若场景中有合适清洗条件，这种组合成立。",
+      "conditions": [
+        "场所有合适的清洗条件"
+      ],
+      "reuse": "independent_hypothetical",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "conditional",
+        "fact": "not_asserted"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "basis": [
+        {
+          "kind": "teacher_review_of_inquiry",
+          "round": 2,
+          "source": "安安在院子洗了茶壶。",
+          "candidate": "安安在凉亭洗了茶壶。",
+          "origin": {
+            "input": "安安在院子洗了茶壶。",
+            "use": "ordinary_classroom"
+          }
+        }
+      ],
+      "candidate_id": "7fbfcb4c14212d869aea5eb20ec5bf5bdae8e02785569dfd6fe61f3d2fa26b1c",
+      "kind": "language_application"
+    }
+  ]
+}

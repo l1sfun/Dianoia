@@ -1,0 +1,25 @@
+{
+  "status": "stage_II_goal_free_experiments_recorded",
+  "research_stage": "II",
+  "episodes": 192,
+  "primary_environment_seeds": 16,
+  "external_learning_goals": 0,
+  "new_user_inputs": 0,
+  "representative_recursive_growth_episodes": 16,
+  "causal_ablation_confirmed_episodes": 16,
+  "representative_new_facts": 361,
+  "representative_recursive_growth_steps": 303,
+  "wrong_fact_writes": 0,
+  "curiosity_tests_passed": 64,
+  "selection_mechanism_added": false,
+  "efficiency_used_as_success_gate": false,
+  "production_core_modified": false,
+  "live_model_unchanged": true,
+  "prior_observation_trials": 576,
+  "documents": [
+    "CURIOSITY-GOAL-FREE.md",
+    "CURIOSITY-OBSERVATIONS.md"
+  ],
+  "interpretation": "behavior independent of external specific learning objectives within the engineered mechanism; not subjective desire",
+  "preserved_non_growth": "8 sparse-evidence episodes: 5 new direct facts, 9 recursive inquiries, zero subsequent verified growth; zero-evidence runs wait without writing facts"
+}

@@ -1,0 +1,364 @@
+{
+  "release": "Research Preview — December 2026",
+  "tag": "research-preview-2026-12",
+  "selection": "research-only allowlist; no private teacher library, raw third-party exams, accounts, runtime or workspace metadata",
+  "checks": {
+    "known_secret_patterns": 0,
+    "internal_absolute_paths": 0,
+    "broken_local_links": 0,
+    "replay_result_files_byte_identical": 3,
+    "frozen_core_unit_tests": 9
+  },
+  "files": [
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 3098,
+      "sha256": "ee5734117a106fae312845526abe57be76773aeeca4efe0e72414d45e9aaf8eb"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1136,
+      "sha256": "fc62c1ed0d6ae5229bfc50de1fafee88fdb868041e4da6ab41a03c2d473cccb8"
+    },
+    {
+      "path": "PHILOSOPHY.md",
+      "bytes": 2362,
+      "sha256": "a391aba4d6662d8734638e69adffa2ea0da8baac39055901fb628879d5dea0d9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7178,
+      "sha256": "8fe6d99fc4b756120c16cb02e8b22cb60d632c49fd5eb9f284e6ff0ac644d764"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 2292,
+      "sha256": "e6957e156b42911963e4d5829865ef0e63e0c5db5b18dc41a8a8e2cf041d5bf8"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1311,
+      "sha256": "1c679fa855776685b945190a57b2ffaca6cca17f61507c512b35f62ecea63727"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 1608,
+      "sha256": "c80892d77bf07094da89c5f167b534451e77dc2669161485d4ac33e6ad518a41"
+    },
+    {
+      "path": "benchmarks/E001-2026-12-03-grade3-trial.json",
+      "bytes": 2075,
+      "sha256": "bc60305edea4f7131d330cae7b181de237873a2b5c0479d15e1dae31b70c0ac5"
+    },
+    {
+      "path": "benchmarks/E001-B-2026-12-04-grade1-trial.json",
+      "bytes": 5255,
+      "sha256": "9a848ddb1f8d0c540d05f689b830f640d5cda0b0c05ad3f5eed17e08a9ab4be9"
+    },
+    {
+      "path": "benchmarks/E001-B-2026-12-07-summary.json",
+      "bytes": 151469,
+      "sha256": "c03d6342b3f2be5aad6fc969de38085fcd7ef5576ca5a9a19135b95a6f0b00f3"
+    },
+    {
+      "path": "benchmarks/README.md",
+      "bytes": 1124,
+      "sha256": "6321f9b888b0460062e6d2dce5ac9d5e91a4d1048502db42e92f82d595f9c2d9"
+    },
+    {
+      "path": "experiments/E001-B/foundation-relations/lesson.json",
+      "bytes": 21027,
+      "sha256": "49f2f1853c353a7bac2a3114192f147e3a2a169096ae3b361e459b276d27196f"
+    },
+    {
+      "path": "experiments/E001-B/foundation-relations/result.json",
+      "bytes": 662207,
+      "sha256": "e2eef1dbbc4721cefddb09b982e9920c44a9f90a389a310f13c4d2ea5d98d677"
+    },
+    {
+      "path": "experiments/E001-B/inclusion/lesson.json",
+      "bytes": 1691,
+      "sha256": "e79103cf955cfe411f8697ba9b075bc109feb6910beabf6989cd6c63dd02f69e"
+    },
+    {
+      "path": "experiments/E001-B/inclusion/result.json",
+      "bytes": 441022,
+      "sha256": "aa1512f762ddcfefb10ddfe7eb730560d5108e97925dd94fe07caa9f0ca44d93"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/feedback-round1.json",
+      "bytes": 3122,
+      "sha256": "b52b5485c4d8b52580dcf976bc201242e3f337c884e23bf7c5ece571517e7557"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/feedback-round2.json",
+      "bytes": 3128,
+      "sha256": "af623aae1e8acc97d100066b43079f6add4bf4804c9b5c4ec4541269f12277f6"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/feedback-round3.json",
+      "bytes": 3197,
+      "sha256": "0273c9a1e3981c0606805d4c67a8553aec1466952dd6f690b00936ad547568e7"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/feedback-round4.json",
+      "bytes": 3362,
+      "sha256": "1ea0295a03f3c20b1e1a7072fd3b676888057dae2a2e97cc79b0d1dab920297e"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/feedback-round5.json",
+      "bytes": 3233,
+      "sha256": "158332423a028f1d0588ff809f488b435ae47658d2809eb481f40df626d6bb67"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/lexical-lesson.json",
+      "bytes": 9384,
+      "sha256": "2e49fc897fbc1195d70b31340ea89f0b235d2adf6755c9b7ddc5876eedbf1a8d"
+    },
+    {
+      "path": "experiments/E001-B/symbol-samples/result.json",
+      "bytes": 2032936,
+      "sha256": "8e26502d7345882e700e72721ef832b50f2ae7652d526aff454eb35d854ceccf"
+    },
+    {
+      "path": "experiments/E002/archive/causal-example.json",
+      "bytes": 1481,
+      "sha256": "f60777edc6680bd138ff284fafa97ca5af1395341a18155c5b388badd91d4437"
+    },
+    {
+      "path": "experiments/E002/archive/completion.json",
+      "bytes": 1018,
+      "sha256": "a6b77176ff17225f59cd892d67070e9af75434444912a025aeda2c0c4404e97c"
+    },
+    {
+      "path": "experiments/E002/archive/curiosity-tests.log",
+      "bytes": 163,
+      "sha256": "cabdac129dc1632e4476b8679afd1453c13db923d5342142d524b93267a29fc0"
+    },
+    {
+      "path": "experiments/E002/archive/environments.frozen.json",
+      "bytes": 826584,
+      "sha256": "358da715a36d0d78511483a352ad7f8586990a3a510d08b95cc9aa4c280a8693"
+    },
+    {
+      "path": "experiments/E002/archive/episodes.jsonl",
+      "bytes": 9316434,
+      "sha256": "4edb768d47e8ae30f4c3c64428252ae955d82452a63637c193ce704e8b4830d7"
+    },
+    {
+      "path": "experiments/E002/archive/manifest.json",
+      "bytes": 1219,
+      "sha256": "00f5f79d2244ceed4fe1490743607d7461b826e7b2610e7c93abf352d50c5c46"
+    },
+    {
+      "path": "experiments/E002/archive/pause-resume-controls.json",
+      "bytes": 979,
+      "sha256": "fbf64bbbebc6e229ce055d85b803bb3f1e05067ec3c05b5aa5ce1d775795bcbe"
+    },
+    {
+      "path": "experiments/E002/archive/replay-controls.json",
+      "bytes": 267,
+      "sha256": "b5e8ac348648a7ba603936545b610f98ee73513d61ef4cdb08b973efa1df77ba"
+    },
+    {
+      "path": "experiments/E002/archive/result.json",
+      "bytes": 559,
+      "sha256": "705b429441c8708a0e1fbd8a216540125623d44b2fb79225b70afac431e40dff"
+    },
+    {
+      "path": "experiments/E002/archive/summary.json",
+      "bytes": 4982,
+      "sha256": "3f71a2227c8f0635b88cf00c4e477ceb44dda101587c12a619d092bd4c2570f3"
+    },
+    {
+      "path": "experiments/E002/frozen-source/curiosity.py",
+      "bytes": 12799,
+      "sha256": "1bf5d8f56d6247a8de993a9bc86c8315a13d9226520bd4fc92214532f5317ba0"
+    },
+    {
+      "path": "experiments/E002/frozen-source/curiosity_goal_free_study.py",
+      "bytes": 16760,
+      "sha256": "a262e71e20739f2b957c1dd710aa15ac2de4064bfabcdfe1b4afb24741d3e9cc"
+    },
+    {
+      "path": "experiments/E002/recursive-20261203-003-summary.json",
+      "bytes": 4733,
+      "sha256": "90140a048f022901aa9ab3822a875c90a8a415b8b2ee2ca1706bbc4362a9a60b"
+    },
+    {
+      "path": "experiments/E003/archive/baseline/abstraction.json",
+      "bytes": 9560,
+      "sha256": "1291465cedd2549320b931103f88c999dee3f943e8e80b8b51bbcde8a5690800"
+    },
+    {
+      "path": "experiments/E003/archive/baseline/composition.json",
+      "bytes": 3390,
+      "sha256": "d0661fbc5f6824cca57bea390196adc4f8380fb0ac6c59e33207432dfe03d5a7"
+    },
+    {
+      "path": "experiments/E003/archive/baseline/manifest.json",
+      "bytes": 2407,
+      "sha256": "a5edc470fcd9681e78e01b5041a3c5bd78e5e17eea58d542ac628853c78df10d"
+    },
+    {
+      "path": "experiments/E003/archive/baseline/result.json",
+      "bytes": 347,
+      "sha256": "99c2539c695f7f5837aa2f16c44c362636d89fe6b5ab6524bcc6c4ef64b58499"
+    },
+    {
+      "path": "experiments/E003/archive/baseline/rule-inquiry.json",
+      "bytes": 128832,
+      "sha256": "5f0471e86255ef076ba7411c3b74becb7b7d1bc687538573494fb9dc7937005a"
+    },
+    {
+      "path": "experiments/E003/archive/initial-rule-inquiry/cross-predicate-check.json",
+      "bytes": 33264,
+      "sha256": "aad70d4f33a3a3fc5dcc88d8e2f44888f271b8db32907df82cf209348e7f161f"
+    },
+    {
+      "path": "experiments/E003/archive/initial-rule-inquiry/protocol.json",
+      "bytes": 1788,
+      "sha256": "f6fa36de89e853bf5d54c4593f171d16a16264ef9abe2e6737a868366806fb88"
+    },
+    {
+      "path": "experiments/E003/archive/initial-rule-inquiry/result.json",
+      "bytes": 1443,
+      "sha256": "8424ae7811ef42f5e2c9c0637c0c4071b8a7978927f220df5db1781b7d58b017"
+    },
+    {
+      "path": "experiments/E003/archive/rule-recursion/causal-example.json",
+      "bytes": 14222,
+      "sha256": "c1030c6f72a6ee697449c3013a16d198d430795322518c3ffd3c5d2c6313c4d9"
+    },
+    {
+      "path": "experiments/E003/archive/rule-recursion/independent-check.json",
+      "bytes": 409,
+      "sha256": "74b18ba4aba83cdc7d34222a14689a899718050c12c2d5c61880287a0d60c7ef"
+    },
+    {
+      "path": "experiments/E003/archive/rule-recursion/protocol.json",
+      "bytes": 1629,
+      "sha256": "bacc34942a6c209566211a8fa0cf7003f60ea4e7731207b5b53ce05ff374d431"
+    },
+    {
+      "path": "experiments/E003/archive/rule-recursion/result.json",
+      "bytes": 517,
+      "sha256": "087c7cc6c448b8fc9ab0c705eb08abb224290027730bf7768a2d175f2de9d894"
+    },
+    {
+      "path": "experiments/E003/frozen-source/CURIOSITY-GOAL-FREE.md",
+      "bytes": 8893,
+      "sha256": "135d2c1a9f566a9f70bf6b11466aefa2a13da9af86af22f4b8187481a61bca3e"
+    },
+    {
+      "path": "experiments/E003/frozen-source/CURIOSITY-OBSERVATIONS.md",
+      "bytes": 4802,
+      "sha256": "59da75eef198a4cac1e9a1ab041cb0536912967c955378b48183ebc01644879c"
+    },
+    {
+      "path": "experiments/E003/frozen-source/artifacts/dianoia-relations-baseline-20261204-001/manifest.json",
+      "bytes": 2407,
+      "sha256": "a5edc470fcd9681e78e01b5041a3c5bd78e5e17eea58d542ac628853c78df10d"
+    },
+    {
+      "path": "experiments/E003/frozen-source/artifacts/dianoia-rule-inquiry-20261204-001/result.json",
+      "bytes": 1443,
+      "sha256": "8424ae7811ef42f5e2c9c0637c0c4071b8a7978927f220df5db1781b7d58b017"
+    },
+    {
+      "path": "experiments/E003/frozen-source/deferred_relations.py",
+      "bytes": 4484,
+      "sha256": "52c5ecd7706763298f620aa235d26b3d9cf7033a5700ab351791f742676e40a2"
+    },
+    {
+      "path": "experiments/E003/frozen-source/primary_training.py",
+      "bytes": 521,
+      "sha256": "01e1eb0573c05bba97be24c1d447cea791c1c59985c2cfba62781b4201e911a0"
+    },
+    {
+      "path": "experiments/E003/frozen-source/symbolic_relation_baseline_study.py",
+      "bytes": 10968,
+      "sha256": "1dad050c9b657df9f489d042f8be685246ce8d038453e8ba29a70522ed65edef"
+    },
+    {
+      "path": "experiments/E003/frozen-source/symbolic_relations.py",
+      "bytes": 7418,
+      "sha256": "2b57e0b5005d881f32777f11182fac9cd6a2ac8ed8a2664e7c3ee0a96143286b"
+    },
+    {
+      "path": "experiments/E003/frozen-source/symbolic_rule_inquiry.py",
+      "bytes": 6869,
+      "sha256": "49f5f546fe60ff5af9189540b74b48ade809191caa081a16f9a1719d140b7c15"
+    },
+    {
+      "path": "experiments/E003/frozen-source/symbolic_rule_inquiry_study.py",
+      "bytes": 11494,
+      "sha256": "ce53ce5453994d09dad1a0dfb19064f1ab39fef95205ded8ec98c9c83e22f388"
+    },
+    {
+      "path": "experiments/E003/frozen-source/symbolic_rule_recursion_study.py",
+      "bytes": 15661,
+      "sha256": "47064cb0b89dc178ab3d373c3b10c479eb5af27ba14dea12a920470c667c2649"
+    },
+    {
+      "path": "experiments/E003/frozen-source/tests/test_symbolic_relations.py",
+      "bytes": 5980,
+      "sha256": "15b8579993e5bc2f6edfb3999bf5392f3ed98f14f61e5656f6a0484ac49d5cf9"
+    },
+    {
+      "path": "experiments/README.md",
+      "bytes": 3077,
+      "sha256": "5424bc14a1f622dce7605134912f39185b990bb8713541dda49b7947be208ad3"
+    },
+    {
+      "path": "experiments/preview-replay-verification.json",
+      "bytes": 967,
+      "sha256": "2eeac3f87d2497f222f96770c1a9136db02d8f2eaab08a7365d78811437ff853"
+    },
+    {
+      "path": "reports/E001-B-2026-12-07-zh.md",
+      "bytes": 19481,
+      "sha256": "797e849ab22fb5e531daf7e53b60f3dfb92b6c401507aba8e0dbd711831b327e"
+    },
+    {
+      "path": "reports/E001-Teaching-historical-zh.md",
+      "bytes": 14860,
+      "sha256": "607e398084b80a9a88448169cbe32f61da3752d6b70c0c719816e3ba23937476"
+    },
+    {
+      "path": "reports/E002-Knowledge-Seeking-historical-zh.md",
+      "bytes": 14557,
+      "sha256": "4b698aa564d5dafaea80a46a2888196e1425a181b7e497330a6bf6eb3f49be17"
+    },
+    {
+      "path": "reports/README.md",
+      "bytes": 930,
+      "sha256": "e192c2d67274651ea2b53acbc5a4c0dbd51d5640af3ab7906b7c0d68ad1bb799"
+    },
+    {
+      "path": "research/E001-B-Basic-Education/README.md",
+      "bytes": 1818,
+      "sha256": "3964bb6478e5dc9a8c7bc819f17fb65bc721ceed60ebbeb2d9f7fffee77d5b33"
+    },
+    {
+      "path": "research/E001-Teaching/README.md",
+      "bytes": 1103,
+      "sha256": "addb3701d0de0e6d4ea68816c2ad491bd17072c95aa3e1bab1fc5b494a09f598"
+    },
+    {
+      "path": "research/E002-Knowledge-Seeking/README.md",
+      "bytes": 1339,
+      "sha256": "adb51c739f5c1b2ca5c5dba9fdc4f1ffd0df956ac7e9f37198e8b4ca3e43b7a4"
+    },
+    {
+      "path": "research/E003-Rule-Learning/README.md",
+      "bytes": 2095,
+      "sha256": "5b17cf808e9b7e1394466749de1465a13db744a689cc69c0ee4eab4cfdee6712"
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 684,
+      "sha256": "fa942af8ebdd5c35a1c24b27717e98dcf84c655f5a952e6bfdea7da130e3c789"
+    }
+  ]
+}

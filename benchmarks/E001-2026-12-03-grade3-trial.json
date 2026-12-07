@@ -1,0 +1,56 @@
+{
+  "model_version": "school13-0.1",
+  "checkpoint": "school13-20261203-003",
+  "knowledge_hash": "1134487818bd0debc372806751806540b4afba3ae39d5b86208676ae87c7b87a",
+  "recorded_at": "2026-12-03T22:50:09.615545+08:00",
+  "study": "浙江杭州临平区2023—2024学年三年级上册期末卷，公开转载文字版试考",
+  "sources": {
+    "语文": "https://www.xbjy.com/xhtml/202410/1419.html",
+    "数学": "https://www.xbjy.com/xhtml/202410/1367.html"
+  },
+  "invocation": "Python 进程直接加载 E001 冻结快照并调用 SchoolDialogue，无 Strata、HTTP 请求或新服务进程",
+  "setup": "按小题或独立作答栏转录。阅读材料与追问共用会话。数学按首页图核对分式与运算符。参考答案只用于事后判分。",
+  "score": {
+    "语文": {
+      "credit": 0,
+      "nominal_scale": 100,
+      "effective_answers": 0
+    },
+    "数学": {
+      "credit": 17.5,
+      "nominal_scale": 100,
+      "allow_correct_fill_despite_missing_diagram_credit": 18.5,
+      "by_section": [
+        {
+          "section": "计算",
+          "earned": 15.5,
+          "paper_points": 26
+        },
+        {
+          "section": "填空",
+          "earned": 0,
+          "paper_points": 27
+        },
+        {
+          "section": "选择",
+          "earned": 0,
+          "paper_points": 12
+        },
+        {
+          "section": "操作",
+          "earned": 0,
+          "paper_points": 10
+        },
+        {
+          "section": "解决问题",
+          "earned": 2,
+          "paper_points": 25
+        }
+      ]
+    }
+  },
+  "marking": "大题分值沿用转载。公开版缺小题细则，计算26分按口算16×0.5、竖式4×2并验算1、混合3×3试评。第26题按两个小问各2分，接受等值时间。口算接受等值分数和小数。",
+  "limitations": "公开版部分附图、公式和版式缺失，缺失与不答在逐项记录中分开。语文纸面规范无法在文字接口上评。满分按100分口径呈现，分数为本次试评。",
+  "teacher": false,
+  "actions_executed": false
+}

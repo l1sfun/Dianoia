@@ -1,0 +1,141 @@
+{
+  "status": "preliminary_supported",
+  "unit_checks": {
+    "passed": 9,
+    "total": 9
+  },
+  "input": "结构化、带来源的事实及声明式查询",
+  "shared_variable_join": {
+    "status": "understood",
+    "scope": "narration",
+    "solutions": [
+      {
+        "bindings": {
+          "N": 12,
+          "X": "爷爷"
+        },
+        "proof": [
+          {
+            "fact": {
+              "predicate": "Read",
+              "args": [
+                "爷爷",
+                "家"
+              ]
+            },
+            "evidence": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "爷爷在家读书"
+              }
+            ]
+          },
+          {
+            "fact": {
+              "predicate": "Own",
+              "args": [
+                "爷爷",
+                "书",
+                12
+              ]
+            },
+            "evidence": [
+              {
+                "start": 0,
+                "end": 7,
+                "text": "爷爷有12本书"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "declared_rule_ablation": {
+    "same_observations": true,
+    "rule": "greater.transitive",
+    "with_rule": {
+      "status": "understood",
+      "scope": "narration",
+      "solutions": [
+        {
+          "bindings": {
+            "X": "舟"
+          },
+          "proof": [
+            {
+              "derived": {
+                "predicate": "Greater",
+                "args": [
+                  "舟",
+                  "瓦"
+                ]
+              },
+              "rule": "greater.transitive",
+              "from": [
+                {
+                  "predicate": "Greater",
+                  "args": [
+                    "舟",
+                    "石"
+                  ]
+                },
+                {
+                  "predicate": "Greater",
+                  "args": [
+                    "石",
+                    "瓦"
+                  ]
+                }
+              ]
+            },
+            {
+              "fact": {
+                "predicate": "Greater",
+                "args": [
+                  "舟",
+                  "石"
+                ]
+              },
+              "evidence": [
+                {
+                  "start": 0,
+                  "end": 4,
+                  "text": "舟大于石"
+                }
+              ]
+            },
+            {
+              "fact": {
+                "predicate": "Greater",
+                "args": [
+                  "石",
+                  "瓦"
+                ]
+              },
+              "evidence": [
+                {
+                  "start": 0,
+                  "end": 4,
+                  "text": "石大于瓦"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "without_rule": {
+      "status": "insufficient_evidence",
+      "reason": "no_supported_binding",
+      "scope": "narration"
+    }
+  },
+  "scope_limits": [
+    "只对指定作用域求解。作用域标签与论元的来源由调用方提供。",
+    "约束当前由共享变量、常量和有限关系规则表达。",
+    "规则由调用方声明，推理结果与观察证据一起返回。",
+    "唯一性按完整匹配的变量投影判断。如需先确认特指对象唯一，须单独验证描述的候选集。"
+  ]
+}

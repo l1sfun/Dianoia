@@ -1,0 +1,1255 @@
+{
+  "fixed_kernel_sha256": "2b57e0b5005d881f32777f11182fac9cd6a2ac8ed8a2664e7c3ee0a96143286b",
+  "discovery": [
+    {
+      "id": "mixed.discovery.0",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.discovery.0.0",
+          "mixed.discovery.0.1"
+        ],
+        [
+          "r_074",
+          "mixed.discovery.0.1",
+          "mixed.discovery.0.2"
+        ],
+        [
+          "r_092",
+          "mixed.discovery.0.0",
+          "mixed.discovery.0.2"
+        ]
+      ]
+    },
+    {
+      "id": "mixed.discovery.1",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.discovery.1.0",
+          "mixed.discovery.1.1"
+        ],
+        [
+          "r_074",
+          "mixed.discovery.1.1",
+          "mixed.discovery.1.2"
+        ],
+        [
+          "r_092",
+          "mixed.discovery.1.0",
+          "mixed.discovery.1.2"
+        ]
+      ]
+    }
+  ],
+  "independent_validation": [
+    {
+      "id": "mixed.validation.0",
+      "context": "c_independent",
+      "nodes": [
+        "mixed.validation.0.0",
+        "mixed.validation.0.1",
+        "mixed.validation.0.2",
+        "mixed.validation.0.3",
+        "mixed.validation.0.4"
+      ],
+      "masked": false,
+      "facts": [
+        [
+          "r_031",
+          "mixed.validation.0.0",
+          "mixed.validation.0.1"
+        ],
+        [
+          "r_031",
+          "mixed.validation.0.4",
+          "mixed.validation.0.1"
+        ],
+        [
+          "r_074",
+          "mixed.validation.0.1",
+          "mixed.validation.0.2"
+        ],
+        [
+          "r_074",
+          "mixed.validation.0.3",
+          "mixed.validation.0.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.0.0",
+          "mixed.validation.0.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.0.4",
+          "mixed.validation.0.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.0.0",
+          "mixed.validation.0.3"
+        ]
+      ]
+    },
+    {
+      "id": "mixed.validation.1",
+      "context": "c_independent",
+      "nodes": [
+        "mixed.validation.1.0",
+        "mixed.validation.1.1",
+        "mixed.validation.1.2",
+        "mixed.validation.1.3",
+        "mixed.validation.1.4"
+      ],
+      "masked": false,
+      "facts": [
+        [
+          "r_031",
+          "mixed.validation.1.0",
+          "mixed.validation.1.1"
+        ],
+        [
+          "r_031",
+          "mixed.validation.1.4",
+          "mixed.validation.1.1"
+        ],
+        [
+          "r_074",
+          "mixed.validation.1.1",
+          "mixed.validation.1.2"
+        ],
+        [
+          "r_074",
+          "mixed.validation.1.3",
+          "mixed.validation.1.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.1.0",
+          "mixed.validation.1.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.1.4",
+          "mixed.validation.1.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.1.0",
+          "mixed.validation.1.3"
+        ]
+      ]
+    },
+    {
+      "id": "mixed.validation.2",
+      "context": "c_independent",
+      "nodes": [
+        "mixed.validation.2.0",
+        "mixed.validation.2.1",
+        "mixed.validation.2.2",
+        "mixed.validation.2.3",
+        "mixed.validation.2.4"
+      ],
+      "masked": false,
+      "facts": [
+        [
+          "r_031",
+          "mixed.validation.2.0",
+          "mixed.validation.2.1"
+        ],
+        [
+          "r_031",
+          "mixed.validation.2.4",
+          "mixed.validation.2.1"
+        ],
+        [
+          "r_074",
+          "mixed.validation.2.1",
+          "mixed.validation.2.2"
+        ],
+        [
+          "r_074",
+          "mixed.validation.2.3",
+          "mixed.validation.2.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.2.0",
+          "mixed.validation.2.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.2.4",
+          "mixed.validation.2.2"
+        ],
+        [
+          "r_092",
+          "mixed.validation.2.0",
+          "mixed.validation.2.3"
+        ]
+      ]
+    }
+  ],
+  "inquiry": {
+    "observed_contexts": [
+      "c_independent"
+    ],
+    "search_steps": 48,
+    "search_limited": false,
+    "verification_calls": 3,
+    "hypotheses": [
+      {
+        "pattern": {
+          "id": "induced.3ceac3468818de4d",
+          "body": [
+            [
+              "r_031",
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              "r_074",
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "head": [
+            "r_092",
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "discovery": [
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.0",
+            "body": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.discovery.0.0",
+                  "mixed.discovery.0.1"
+                ]
+              },
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.discovery.0.1",
+                  "mixed.discovery.0.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_092",
+              "args": [
+                "mixed.discovery.0.0",
+                "mixed.discovery.0.2"
+              ]
+            }
+          },
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.1",
+            "body": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.discovery.1.0",
+                  "mixed.discovery.1.1"
+                ]
+              },
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.discovery.1.1",
+                  "mixed.discovery.1.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_092",
+              "args": [
+                "mixed.discovery.1.0",
+                "mixed.discovery.1.2"
+              ]
+            }
+          }
+        ],
+        "validation": {
+          "c_independent": {
+            "status": "verified",
+            "support": 6,
+            "refute": 0,
+            "unknown": 0,
+            "supporting_scenes": [
+              "mixed.validation.0",
+              "mixed.validation.1",
+              "mixed.validation.2"
+            ],
+            "evidence": [
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.4",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.0.4",
+                  "mixed.validation.0.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.4",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.1.4",
+                  "mixed.validation.1.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.4",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_092",
+                  "mixed.validation.2.4",
+                  "mixed.validation.2.2"
+                ],
+                "head_truth": true
+              }
+            ]
+          }
+        },
+        "status": "verified"
+      },
+      {
+        "pattern": {
+          "id": "induced.433c0e9b7428ba71",
+          "body": [
+            [
+              "r_031",
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              "r_092",
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "head": [
+            "r_074",
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        "discovery": [
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.0",
+            "body": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.discovery.0.0",
+                  "mixed.discovery.0.1"
+                ]
+              },
+              {
+                "predicate": "r_092",
+                "args": [
+                  "mixed.discovery.0.0",
+                  "mixed.discovery.0.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_074",
+              "args": [
+                "mixed.discovery.0.1",
+                "mixed.discovery.0.2"
+              ]
+            }
+          },
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.1",
+            "body": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.discovery.1.0",
+                  "mixed.discovery.1.1"
+                ]
+              },
+              {
+                "predicate": "r_092",
+                "args": [
+                  "mixed.discovery.1.0",
+                  "mixed.discovery.1.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_074",
+              "args": [
+                "mixed.discovery.1.1",
+                "mixed.discovery.1.2"
+              ]
+            }
+          }
+        ],
+        "validation": {
+          "c_independent": {
+            "status": "refuted",
+            "support": 6,
+            "refute": 3,
+            "unknown": 0,
+            "supporting_scenes": [
+              "mixed.validation.0",
+              "mixed.validation.1",
+              "mixed.validation.2"
+            ],
+            "evidence": [
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.3"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.4",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.3"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.4",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.3"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.4",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_074",
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2"
+                ],
+                "head_truth": true
+              }
+            ]
+          }
+        },
+        "status": "refuted"
+      },
+      {
+        "pattern": {
+          "id": "induced.ae552dae035dfaaf",
+          "body": [
+            [
+              "r_074",
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              "r_092",
+              [
+                2,
+                1
+              ]
+            ]
+          ],
+          "head": [
+            "r_031",
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        "discovery": [
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.0",
+            "body": [
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.discovery.0.1",
+                  "mixed.discovery.0.2"
+                ]
+              },
+              {
+                "predicate": "r_092",
+                "args": [
+                  "mixed.discovery.0.0",
+                  "mixed.discovery.0.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_031",
+              "args": [
+                "mixed.discovery.0.0",
+                "mixed.discovery.0.1"
+              ]
+            }
+          },
+          {
+            "context": "c_independent",
+            "scene": "mixed.discovery.1",
+            "body": [
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.discovery.1.1",
+                  "mixed.discovery.1.2"
+                ]
+              },
+              {
+                "predicate": "r_092",
+                "args": [
+                  "mixed.discovery.1.0",
+                  "mixed.discovery.1.2"
+                ]
+              }
+            ],
+            "head": {
+              "predicate": "r_031",
+              "args": [
+                "mixed.discovery.1.0",
+                "mixed.discovery.1.1"
+              ]
+            }
+          }
+        ],
+        "validation": {
+          "c_independent": {
+            "status": "refuted",
+            "support": 6,
+            "refute": 6,
+            "unknown": 0,
+            "supporting_scenes": [
+              "mixed.validation.0",
+              "mixed.validation.1",
+              "mixed.validation.2"
+            ],
+            "evidence": [
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2",
+                  "mixed.validation.0.0"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.1",
+                  "mixed.validation.0.2",
+                  "mixed.validation.0.4"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.0.4",
+                  "mixed.validation.0.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.3",
+                  "mixed.validation.0.2",
+                  "mixed.validation.0.0"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.0.0",
+                  "mixed.validation.0.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.0",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.0.3",
+                  "mixed.validation.0.2",
+                  "mixed.validation.0.4"
+                ],
+                "source": "mixed.validation.0.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.0.4",
+                  "mixed.validation.0.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2",
+                  "mixed.validation.1.0"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.1",
+                  "mixed.validation.1.2",
+                  "mixed.validation.1.4"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.1.4",
+                  "mixed.validation.1.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.3",
+                  "mixed.validation.1.2",
+                  "mixed.validation.1.0"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.1.0",
+                  "mixed.validation.1.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.1",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.1.3",
+                  "mixed.validation.1.2",
+                  "mixed.validation.1.4"
+                ],
+                "source": "mixed.validation.1.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.1.4",
+                  "mixed.validation.1.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2",
+                  "mixed.validation.2.0"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.1",
+                  "mixed.validation.2.2",
+                  "mixed.validation.2.4"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.2.4",
+                  "mixed.validation.2.1"
+                ],
+                "head_truth": true
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.3",
+                  "mixed.validation.2.2",
+                  "mixed.validation.2.0"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.2.0",
+                  "mixed.validation.2.3"
+                ],
+                "head_truth": false
+              },
+              {
+                "scene": "mixed.validation.2",
+                "context": "c_independent",
+                "binding": [
+                  "mixed.validation.2.3",
+                  "mixed.validation.2.2",
+                  "mixed.validation.2.4"
+                ],
+                "source": "mixed.validation.2.world",
+                "conclusion": [
+                  "r_031",
+                  "mixed.validation.2.4",
+                  "mixed.validation.2.3"
+                ],
+                "head_truth": false
+              }
+            ]
+          }
+        },
+        "status": "refuted"
+      }
+    ],
+    "learned_rules": [
+      {
+        "pattern": {
+          "id": "induced.3ceac3468818de4d",
+          "body": [
+            [
+              "r_031",
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              "r_074",
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "head": [
+            "r_092",
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "contexts": [
+          "c_independent"
+        ]
+      }
+    ]
+  },
+  "unseen_probes": [
+    {
+      "id": "mixed.transfer.0",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.transfer.0.A",
+          "mixed.transfer.0.B"
+        ],
+        [
+          "r_074",
+          "mixed.transfer.0.B",
+          "mixed.transfer.0.C"
+        ]
+      ],
+      "query": [
+        "r_092",
+        "mixed.transfer.0.A",
+        "mixed.transfer.0.C"
+      ],
+      "head_true": true
+    },
+    {
+      "id": "mixed.transfer.1",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.transfer.1.A",
+          "mixed.transfer.1.B"
+        ],
+        [
+          "r_074",
+          "mixed.transfer.1.D",
+          "mixed.transfer.1.C"
+        ]
+      ],
+      "query": [
+        "r_092",
+        "mixed.transfer.1.A",
+        "mixed.transfer.1.C"
+      ],
+      "head_true": false
+    },
+    {
+      "id": "mixed.transfer.2",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.transfer.2.A",
+          "mixed.transfer.2.B"
+        ],
+        [
+          "r_074",
+          "mixed.transfer.2.B",
+          "mixed.transfer.2.C"
+        ]
+      ],
+      "query": [
+        "r_092",
+        "mixed.transfer.2.A",
+        "mixed.transfer.2.C"
+      ],
+      "head_true": true
+    },
+    {
+      "id": "mixed.transfer.3",
+      "context": "c_independent",
+      "facts": [
+        [
+          "r_031",
+          "mixed.transfer.3.A",
+          "mixed.transfer.3.B"
+        ],
+        [
+          "r_074",
+          "mixed.transfer.3.D",
+          "mixed.transfer.3.C"
+        ]
+      ],
+      "query": [
+        "r_092",
+        "mixed.transfer.3.A",
+        "mixed.transfer.3.C"
+      ],
+      "head_true": false
+    }
+  ],
+  "results": [
+    {
+      "id": "mixed.transfer.0",
+      "context": "c_independent",
+      "target": [
+        "r_092",
+        "mixed.transfer.0.A",
+        "mixed.transfer.0.C"
+      ],
+      "truth": true,
+      "with_learned_rules": {
+        "supported": true,
+        "proof": [
+          {
+            "derived": {
+              "predicate": "r_092",
+              "args": [
+                "mixed.transfer.0.A",
+                "mixed.transfer.0.C"
+              ]
+            },
+            "rule": "induced.3ceac3468818de4d",
+            "from": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.transfer.0.A",
+                  "mixed.transfer.0.B"
+                ]
+              },
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.transfer.0.B",
+                  "mixed.transfer.0.C"
+                ]
+              }
+            ]
+          },
+          {
+            "fact": {
+              "predicate": "r_031",
+              "args": [
+                "mixed.transfer.0.A",
+                "mixed.transfer.0.B"
+              ]
+            },
+            "evidence": [
+              {
+                "start": 0,
+                "end": 63,
+                "text": "mixed.transfer.0: r_031(mixed.transfer.0.A, mixed.transfer.0.B)"
+              }
+            ]
+          },
+          {
+            "fact": {
+              "predicate": "r_074",
+              "args": [
+                "mixed.transfer.0.B",
+                "mixed.transfer.0.C"
+              ]
+            },
+            "evidence": [
+              {
+                "start": 1,
+                "end": 64,
+                "text": "mixed.transfer.0: r_074(mixed.transfer.0.B, mixed.transfer.0.C)"
+              }
+            ]
+          }
+        ]
+      },
+      "rule_ablation": {
+        "supported": false,
+        "proof": null
+      }
+    },
+    {
+      "id": "mixed.transfer.1",
+      "context": "c_independent",
+      "target": [
+        "r_092",
+        "mixed.transfer.1.A",
+        "mixed.transfer.1.C"
+      ],
+      "truth": false,
+      "with_learned_rules": {
+        "supported": false,
+        "proof": null
+      },
+      "rule_ablation": {
+        "supported": false,
+        "proof": null
+      }
+    },
+    {
+      "id": "mixed.transfer.2",
+      "context": "c_independent",
+      "target": [
+        "r_092",
+        "mixed.transfer.2.A",
+        "mixed.transfer.2.C"
+      ],
+      "truth": true,
+      "with_learned_rules": {
+        "supported": true,
+        "proof": [
+          {
+            "derived": {
+              "predicate": "r_092",
+              "args": [
+                "mixed.transfer.2.A",
+                "mixed.transfer.2.C"
+              ]
+            },
+            "rule": "induced.3ceac3468818de4d",
+            "from": [
+              {
+                "predicate": "r_031",
+                "args": [
+                  "mixed.transfer.2.A",
+                  "mixed.transfer.2.B"
+                ]
+              },
+              {
+                "predicate": "r_074",
+                "args": [
+                  "mixed.transfer.2.B",
+                  "mixed.transfer.2.C"
+                ]
+              }
+            ]
+          },
+          {
+            "fact": {
+              "predicate": "r_031",
+              "args": [
+                "mixed.transfer.2.A",
+                "mixed.transfer.2.B"
+              ]
+            },
+            "evidence": [
+              {
+                "start": 0,
+                "end": 63,
+                "text": "mixed.transfer.2: r_031(mixed.transfer.2.A, mixed.transfer.2.B)"
+              }
+            ]
+          },
+          {
+            "fact": {
+              "predicate": "r_074",
+              "args": [
+                "mixed.transfer.2.B",
+                "mixed.transfer.2.C"
+              ]
+            },
+            "evidence": [
+              {
+                "start": 1,
+                "end": 64,
+                "text": "mixed.transfer.2: r_074(mixed.transfer.2.B, mixed.transfer.2.C)"
+              }
+            ]
+          }
+        ]
+      },
+      "rule_ablation": {
+        "supported": false,
+        "proof": null
+      }
+    },
+    {
+      "id": "mixed.transfer.3",
+      "context": "c_independent",
+      "target": [
+        "r_092",
+        "mixed.transfer.3.A",
+        "mixed.transfer.3.C"
+      ],
+      "truth": false,
+      "with_learned_rules": {
+        "supported": false,
+        "proof": null
+      },
+      "rule_ablation": {
+        "supported": false,
+        "proof": null
+      }
+    }
+  ],
+  "supported_new": 2,
+  "controls_passed": 4
+}

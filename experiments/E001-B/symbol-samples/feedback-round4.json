@@ -1,0 +1,99 @@
+{
+  "homework": [
+    {
+      "action": "approve",
+      "response": "explain_context",
+      "explanation": "出租车是道路载人交通工具，候车室是等待交通工具的地点。如果出租车在窗外或出入口的可视范围内，句子成立；不能单凭候车室的类别推出其中停着出租车。",
+      "conditions": [
+        "出租车处于人物可见范围"
+      ],
+      "reuse": "independent_hypothetical",
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "conditional",
+        "fact": "not_asserted"
+      },
+      "basis": [
+        {
+          "kind": "imitation_homework",
+          "lesson": "e001.g1.grammar.symbol_samples_20261207.round4",
+          "model": "小航在公交站看见了公交车。",
+          "candidate": "朵朵在候车室看见了出租车。",
+          "changes": [
+            {
+              "from": "小航",
+              "to": "朵朵",
+              "roles": [
+                "subject"
+              ]
+            },
+            {
+              "from": "公交站",
+              "to": "候车室",
+              "roles": [
+                "location"
+              ],
+              "shared_learned_categories": [
+                "交通场所",
+                "日常场所"
+              ]
+            },
+            {
+              "from": "公交车",
+              "to": "出租车",
+              "roles": [
+                "object"
+              ],
+              "shared_learned_categories": [
+                "交通工具",
+                "载人交通工具",
+                "道路交通工具",
+                "陆上交通工具"
+              ]
+            }
+          ],
+          "model_rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.transitive_change",
+            "pep.2024.g1.chinese.upper.entity"
+          ]
+        }
+      ],
+      "candidate_id": "426371257b5619764dadee435d407ded5a245a9b1e41b13a36b02ed272fc633f",
+      "kind": "language_application"
+    }
+  ],
+  "inquiry": [
+    {
+      "action": "approve",
+      "response": "confirm",
+      "explanation": "理发师是职业角色，在工作之外同样可以在公交站等待或观察公交车。公交车和公交站分别是交通工具和交通场所，不应因职业词推断其正在工作。",
+      "reuse": "independent_hypothetical",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "valid",
+        "fact": "not_asserted"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "basis": [
+        {
+          "kind": "teacher_review_of_inquiry",
+          "round": 4,
+          "source": "小航在公交站看见了公交车。",
+          "candidate": "理发师在公交站看见了公交车。",
+          "origin": {
+            "input": "小航在公交站看见了公交车。",
+            "use": "ordinary_classroom"
+          }
+        }
+      ],
+      "candidate_id": "9ca13f7e85879f5c41070f3ac423e31d09728be2c9a728e96c18a183bf0da0b9",
+      "kind": "language_application"
+    }
+  ]
+}

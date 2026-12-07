@@ -1,0 +1,16 @@
+{
+  "stage": "II",
+  "episodes": 192,
+  "dense_environment_seeds": 16,
+  "external_learning_objectives": 0,
+  "external_user_inputs": 0,
+  "wrong_fact_writes": 0,
+  "all_local_types_valid": true,
+  "all_dependencies_preexist": true,
+  "all_query_budgets_respected": true,
+  "deterministic_replays": true,
+  "pause_resume_consistent": true,
+  "selection_mechanism_added": false,
+  "production_core_modified": false,
+  "claim": "goal-free, knowledge-grounded recursive inquiry behavior under the supplied mechanism; no efficiency/subjective-motivation claim"
+}

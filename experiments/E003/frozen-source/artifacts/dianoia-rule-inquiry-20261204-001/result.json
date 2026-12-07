@@ -1,0 +1,48 @@
+{
+  "conditions": {
+    "transitive": {
+      "worlds": 8,
+      "worlds_with_rules": 8,
+      "targets_supported": 32,
+      "false_supported": 0,
+      "withheld_positive": 0,
+      "targets_supported_without_rules": 0,
+      "targets": 32
+    },
+    "nontransitive": {
+      "worlds": 8,
+      "worlds_with_rules": 0,
+      "targets_supported": 0,
+      "false_supported": 0,
+      "withheld_positive": 0,
+      "targets_supported_without_rules": 0,
+      "targets": 32
+    },
+    "contextual": {
+      "worlds": 8,
+      "worlds_with_rules": 8,
+      "targets_supported": 16,
+      "false_supported": 0,
+      "withheld_positive": 0,
+      "targets_supported_without_rules": 0,
+      "targets": 32
+    },
+    "insufficient": {
+      "worlds": 8,
+      "worlds_with_rules": 0,
+      "targets_supported": 0,
+      "false_supported": 0,
+      "withheld_positive": 32,
+      "targets_supported_without_rules": 0,
+      "targets": 32
+    }
+  },
+  "learned_before_transfer_sha256": "56f799c65a592b7d4cdaca9dfe949db8a0ab82b1172fec9fe642e0d0c3f2843a",
+  "probe_pairs": 128,
+  "fixed_kernel": true,
+  "learned_rule_candidates": 96,
+  "verification_calls": 192,
+  "counterexamples_retained": 4744,
+  "search_scope": "最多两个有共享论元的观测前提和至多三个变量。根据观测自动抽象结论，无指定谓词或目标规则。",
+  "scope_of_claim": "有限人工合成世界。结论只限于已检验的关系与场景。"
+}

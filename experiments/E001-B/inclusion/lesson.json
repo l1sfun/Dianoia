@@ -1,0 +1,30 @@
+{
+  "grade": 1,
+  "id": "e001.g1.grammar.inclusion_operations",
+  "title": "类别包含与数量关系",
+  "policies": {
+    "e001.g1.grammar.inclusion_operations": {
+      "unit_relation": "CountUnit",
+      "effect_relation": "ActionQuantityEffect",
+      "disjoint_relation": "CountDisjoint",
+      "quantity_effects": {
+        "转移": "give"
+      },
+      "sum_operator": "+",
+      "formulas": {
+        "transitivity": "IsA(A,B) ∧ IsA(B,C) ⇒ IsA(A,C)",
+        "action_inheritance": "IsA(v,V) ∧ ActionQuantityEffect(V,e) ⇒ ActionQuantityEffect(v,e) [physical quantity context]",
+        "unit_inheritance": "IsA(A,C) ∧ CountUnit(C,u,b,inherit) ⇒ CountUnit(A,u,b)",
+        "count_union": "∀Gᵢ⊆C; Count(P,Gᵢ,b,nᵢ) ∧ pairwise CountDisjoint(Gᵢ,Gⱼ) ⇒ Count(P,∪Gᵢ,b,Σnᵢ)",
+        "covered_subset": "Count(P,C,b,n) ∧ IsA(A,C) ⇒ Count(P,A,b,m) ≤ n [same scope]"
+      }
+    }
+  },
+  "teacher_explanation": [
+    "属于可以表达种类的包含。小类属于大类，不代表两个小类必定互斥。",
+    "给、递给、交给属于实物转移的动作。实物从给予者移到接受者，两人的余额须分别绑定。交给任务处理等非实物语境不据此计算。",
+    "普通独立的杯子和瓶子可以互斥地计数，它们都是容器，通常用个。同一物体不能重复计数。",
+    "件与支在本课文具计数的语境可表示同一计数基准：单个物体。成套、成对等不能直接加到单件数量。",
+    "计数按已描述的对象集合，不断言未说明的对象不存在。总数已经给出时，子类不再重复相加；交叉情况未说明时保留未知。"
+  ]
+}

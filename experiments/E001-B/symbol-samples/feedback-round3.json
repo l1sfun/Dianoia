@@ -1,0 +1,93 @@
+{
+  "homework": [
+    {
+      "action": "hold",
+      "response": "explain_context",
+      "explanation": "队员是某个团队的成员，需明确所属团队。真实长颈鹿通常不在普通商店中；若是长颈鹿玩具、图片或可见的真实动物，认知对象不同，不能仅凭语法猜测。这个假设场景并非逻辑上不可能，但缺普通语境依据，需要改写或补说明。",
+      "term": "队员",
+      "usage": {
+        "meaning": "团队的成员",
+        "reference": "需要团队或已引介人物"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "partial",
+        "fact": "not_asserted"
+      },
+      "basis": [
+        {
+          "kind": "imitation_homework",
+          "lesson": "e001.g1.grammar.symbol_samples_20261207.round3",
+          "model": "小宁在公园看见了鸽子。",
+          "candidate": "队员在购物场所看见了长颈鹿。",
+          "changes": [
+            {
+              "from": "小宁",
+              "to": "队员",
+              "roles": [
+                "subject"
+              ]
+            },
+            {
+              "from": "公园",
+              "to": "购物场所",
+              "roles": [
+                "location"
+              ],
+              "shared_learned_categories": [
+                "日常场所"
+              ]
+            },
+            {
+              "from": "鸽子",
+              "to": "长颈鹿",
+              "roles": [
+                "object"
+              ]
+            }
+          ],
+          "model_rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.transitive_change",
+            "pep.2024.g1.chinese.upper.entity"
+          ]
+        }
+      ],
+      "candidate_id": "52c03786ff903411b0d49881062462beabc1b05150866d2ddcdad73b2c690e8f",
+      "kind": "language_application"
+    }
+  ],
+  "inquiry": [
+    {
+      "action": "approve",
+      "response": "confirm",
+      "explanation": "公园可能见到鸽子，鸽子属于动物；看见的感知对象与地点角色成立。奶奶可以作为已在叙述语境引介的亲属称呼，不断言真实观察已发生。",
+      "reuse": "independent_hypothetical",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "valid",
+        "fact": "not_asserted"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "basis": [
+        {
+          "kind": "teacher_review_of_inquiry",
+          "round": 3,
+          "source": "小宁在公园看见了鸽子。",
+          "candidate": "奶奶在公园看见了鸽子。",
+          "origin": {
+            "input": "小宁在公园看见了鸽子。",
+            "use": "ordinary_classroom"
+          }
+        }
+      ],
+      "candidate_id": "29c74db0bec781ee97647f1804bed5bab40563519d0cc3bdb1fea74790d6cefe",
+      "kind": "language_application"
+    }
+  ]
+}

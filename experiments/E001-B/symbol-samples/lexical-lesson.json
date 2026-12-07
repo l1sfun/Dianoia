@@ -1,0 +1,506 @@
+{
+  "id": "e001.g1.grammar.symbol_samples_20261207",
+  "grade": 1,
+  "title": "日常动作及属性样本",
+  "words": [
+    {
+      "word": "清洗",
+      "canonical": "L_e6b885e6b497",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object",
+          "stationery",
+          "food",
+          "fruit"
+        ],
+        "relation": "wash"
+      }
+    },
+    {
+      "word": "擦拭",
+      "canonical": "L_e693a6e68bad",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "摆放",
+      "canonical": "L_e69186e694be",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object",
+          "book",
+          "stationery"
+        ]
+      }
+    },
+    {
+      "word": "提起",
+      "canonical": "L_e68f90e8b5b7",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object",
+          "book",
+          "stationery"
+        ]
+      }
+    },
+    {
+      "word": "搬动",
+      "canonical": "L_e690ace58aa8",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object",
+          "book",
+          "stationery",
+          "furniture"
+        ]
+      }
+    },
+    {
+      "word": "放回",
+      "canonical": "L_e694bee59b9e",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "object",
+          "book",
+          "stationery"
+        ]
+      }
+    },
+    {
+      "word": "品尝",
+      "canonical": "L_e59381e5b09d",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "food",
+          "fruit"
+        ]
+      }
+    },
+    {
+      "word": "切开",
+      "canonical": "L_e58887e5bc80",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "food",
+          "fruit"
+        ]
+      }
+    },
+    {
+      "word": "搅拌",
+      "canonical": "L_e69085e68b8c",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "food",
+          "material"
+        ]
+      }
+    },
+    {
+      "word": "浇灌",
+      "canonical": "L_e6b587e7818c",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "plant"
+        ]
+      }
+    },
+    {
+      "word": "修剪",
+      "canonical": "L_e4bfaee589aa",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "plant"
+        ]
+      }
+    },
+    {
+      "word": "照看",
+      "canonical": "L_e785a7e79c8b",
+      "pos": "verb",
+      "tags": [
+        "VERB"
+      ],
+      "aliases": [],
+      "semantics": {
+        "arity": 1,
+        "subject_types": [
+          "person"
+        ],
+        "object_types": [
+          "person",
+          "animal",
+          "plant"
+        ]
+      }
+    },
+    {
+      "word": "整洁",
+      "canonical": "L_e695b4e6b481",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "place",
+          "object"
+        ],
+        "predicative_types": [
+          "place",
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "柔软",
+      "canonical": "L_e69f94e8bdaf",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object",
+          "food"
+        ],
+        "predicative_types": [
+          "object",
+          "food"
+        ]
+      }
+    },
+    {
+      "word": "坚硬",
+      "canonical": "L_e59d9ae7a1ac",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object",
+          "food"
+        ],
+        "predicative_types": [
+          "object",
+          "food"
+        ]
+      }
+    },
+    {
+      "word": "潮湿",
+      "canonical": "L_e6bdaee6b9bf",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "place",
+          "object"
+        ],
+        "predicative_types": [
+          "place",
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "干燥",
+      "canonical": "L_e5b9b2e787a5",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "place",
+          "object"
+        ],
+        "predicative_types": [
+          "place",
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "光滑",
+      "canonical": "L_e58589e6bb91",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object"
+        ],
+        "predicative_types": [
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "粗糙",
+      "canonical": "L_e7b297e7b399",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object"
+        ],
+        "predicative_types": [
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "透明",
+      "canonical": "L_e9808fe6988e",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object"
+        ],
+        "predicative_types": [
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "冰凉",
+      "canonical": "L_e586b0e58789",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object",
+          "food"
+        ],
+        "predicative_types": [
+          "object",
+          "food"
+        ]
+      }
+    },
+    {
+      "word": "温暖",
+      "canonical": "L_e6b8a9e69a96",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "place",
+          "object"
+        ],
+        "predicative_types": [
+          "place",
+          "object"
+        ]
+      }
+    },
+    {
+      "word": "整齐",
+      "canonical": "L_e695b4e9bd90",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "object",
+          "furniture",
+          "stationery",
+          "place"
+        ],
+        "predicative_types": [
+          "object",
+          "furniture",
+          "stationery",
+          "place"
+        ]
+      }
+    },
+    {
+      "word": "昏暗",
+      "canonical": "L_e6988fe69a97",
+      "pos": "adjective",
+      "tags": [
+        "ADJ"
+      ],
+      "aliases": [],
+      "semantics": {
+        "modifies": [
+          "place"
+        ],
+        "predicative_types": [
+          "place"
+        ]
+      }
+    }
+  ],
+  "policies": {
+    "e001.g1.grammar.symbol_samples_20261207": {
+      "word_relations": [
+        [
+          "清洗",
+          "similar",
+          "洗",
+          "实物清洁的动作"
+        ],
+        [
+          "擦拭",
+          "similar",
+          "擦",
+          "接触物体表面进行清洁"
+        ],
+        [
+          "柔软",
+          "opposite",
+          "坚硬",
+          "物体触感"
+        ],
+        [
+          "潮湿",
+          "opposite",
+          "干燥",
+          "含水状态"
+        ],
+        [
+          "光滑",
+          "opposite",
+          "粗糙",
+          "物体表面状态"
+        ]
+      ]
+    }
+  },
+  "teacher_explanation": [
+    "动作词有主体与对象角色；清洗和洗在实物清洁语境近义，不能替换每个洗字词组。",
+    "品尝不必然吃完一份物品，放回不必然改变所有权，不能凭动作名称猜测数量效果。",
+    "属性词的适用对象和义项必须一致。柔软与坚硬、潮湿与干燥、光滑与粗糙属于不同的属性维度。"
+  ]
+}

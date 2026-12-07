@@ -1,0 +1,12 @@
+{
+  "positive_worlds": 6,
+  "independent_counterexample_worlds": 6,
+  "candidate_R2_removed_and_restored": 6,
+  "candidate_R3_depends_on_R2": 6,
+  "R2_refuted_by_independent_evidence": 6,
+  "deepest_unseen_proofs": 12,
+  "deepest_unseen_proofs_fixed_view": 0,
+  "trace_frozen_before_scoring_sha256": "e1edbed3f87d0be61aa11775eb3c9840cdb877fc4a81ea789091271311986c6e",
+  "fixed_kernel": true,
+  "tested_boundary": "三层、三种论元连接结构，每条规则最多两个前提；合成场景；本地复现。"
+}

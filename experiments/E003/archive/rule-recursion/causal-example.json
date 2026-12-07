@@ -1,0 +1,610 @@
+{
+  "seed": "167.0",
+  "source_trace_sha256": "e1edbed3f87d0be61aa11775eb3c9840cdb877fc4a81ea789091271311986c6e",
+  "chain": [
+    {
+      "round": 1,
+      "rule": {
+        "id": "induced.7f351ce42d5460e2",
+        "body": [
+          [
+            "r_a56cb0e149",
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            "r_a8167fb796",
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "head": [
+          "r_2ab8e9bce3",
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "discovery_witness": {
+        "context": "c_2f50f",
+        "scene": "167.d0.0",
+        "body": [
+          {
+            "predicate": "r_a56cb0e149",
+            "args": [
+              "167.d0.0.e3",
+              "167.d0.0.e2"
+            ]
+          },
+          {
+            "predicate": "r_a8167fb796",
+            "args": [
+              "167.d0.0.e11",
+              "167.d0.0.e3"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "r_2ab8e9bce3",
+          "args": [
+            "167.d0.0.e11",
+            "167.d0.0.e2"
+          ]
+        },
+        "derived_premises": []
+      },
+      "independent_verified_scenes": [
+        "167.v0.0",
+        "167.v0.1",
+        "167.v0.2"
+      ],
+      "independent_evidence_example": {
+        "scene": "167.v0.0",
+        "context": "c_2f50f",
+        "binding": [
+          "167.v0.0.e8",
+          "167.v0.0.e9",
+          "167.v0.0.e1"
+        ],
+        "source": "167.v0.0.world",
+        "conclusion": [
+          "r_2ab8e9bce3",
+          "167.v0.0.e1",
+          "167.v0.0.e9"
+        ],
+        "head_truth": true
+      }
+    },
+    {
+      "round": 2,
+      "rule": {
+        "id": "induced.990801890fda6908",
+        "body": [
+          [
+            "r_0184e3c2d1",
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            "r_2ab8e9bce3",
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "head": [
+          "r_dced32e844",
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "discovery_witness": {
+        "context": "c_2f50f",
+        "scene": "167.d1.0",
+        "body": [
+          {
+            "predicate": "r_0184e3c2d1",
+            "args": [
+              "167.d1.0.e1",
+              "167.d1.0.e11"
+            ]
+          },
+          {
+            "predicate": "r_2ab8e9bce3",
+            "args": [
+              "167.d1.0.e1",
+              "167.d1.0.e10"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "r_dced32e844",
+          "args": [
+            "167.d1.0.e10",
+            "167.d1.0.e11"
+          ]
+        },
+        "derived_premises": [
+          {
+            "fact": {
+              "predicate": "r_2ab8e9bce3",
+              "args": [
+                "167.d1.0.e1",
+                "167.d1.0.e10"
+              ]
+            },
+            "proof": [
+              {
+                "derived": {
+                  "predicate": "r_2ab8e9bce3",
+                  "args": [
+                    "167.d1.0.e1",
+                    "167.d1.0.e10"
+                  ]
+                },
+                "rule": "induced.7f351ce42d5460e2",
+                "from": [
+                  {
+                    "predicate": "r_a56cb0e149",
+                    "args": [
+                      "167.d1.0.e8",
+                      "167.d1.0.e10"
+                    ]
+                  },
+                  {
+                    "predicate": "r_a8167fb796",
+                    "args": [
+                      "167.d1.0.e1",
+                      "167.d1.0.e8"
+                    ]
+                  }
+                ]
+              },
+              {
+                "fact": {
+                  "predicate": "r_a56cb0e149",
+                  "args": [
+                    "167.d1.0.e8",
+                    "167.d1.0.e10"
+                  ]
+                },
+                "evidence": [
+                  {
+                    "start": 1,
+                    "end": 16,
+                    "text": "167.d1.0.fact.1"
+                  }
+                ]
+              },
+              {
+                "fact": {
+                  "predicate": "r_a8167fb796",
+                  "args": [
+                    "167.d1.0.e1",
+                    "167.d1.0.e8"
+                  ]
+                },
+                "evidence": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "text": "167.d1.0.fact.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "independent_verified_scenes": [
+        "167.v1.0",
+        "167.v1.1",
+        "167.v1.2"
+      ],
+      "independent_evidence_example": {
+        "scene": "167.v1.0",
+        "context": "c_2f50f",
+        "binding": [
+          "167.v1.0.e0",
+          "167.v1.0.e8",
+          "167.v1.0.e2"
+        ],
+        "source": "167.v1.0.world",
+        "conclusion": [
+          "r_dced32e844",
+          "167.v1.0.e2",
+          "167.v1.0.e8"
+        ],
+        "head_truth": true
+      }
+    },
+    {
+      "round": 3,
+      "rule": {
+        "id": "induced.8aab9ae3964cf20e",
+        "body": [
+          [
+            "r_7de7ab6326",
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            "r_dced32e844",
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "head": [
+          "r_3ab54b3703",
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "discovery_witness": {
+        "context": "c_2f50f",
+        "scene": "167.d2.0",
+        "body": [
+          {
+            "predicate": "r_7de7ab6326",
+            "args": [
+              "167.d2.0.e0",
+              "167.d2.0.e6"
+            ]
+          },
+          {
+            "predicate": "r_dced32e844",
+            "args": [
+              "167.d2.0.e2",
+              "167.d2.0.e6"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "r_3ab54b3703",
+          "args": [
+            "167.d2.0.e2",
+            "167.d2.0.e0"
+          ]
+        },
+        "derived_premises": [
+          {
+            "fact": {
+              "predicate": "r_dced32e844",
+              "args": [
+                "167.d2.0.e2",
+                "167.d2.0.e6"
+              ]
+            },
+            "proof": [
+              {
+                "derived": {
+                  "predicate": "r_dced32e844",
+                  "args": [
+                    "167.d2.0.e2",
+                    "167.d2.0.e6"
+                  ]
+                },
+                "rule": "induced.990801890fda6908",
+                "from": [
+                  {
+                    "predicate": "r_0184e3c2d1",
+                    "args": [
+                      "167.d2.0.e10",
+                      "167.d2.0.e6"
+                    ]
+                  },
+                  {
+                    "predicate": "r_2ab8e9bce3",
+                    "args": [
+                      "167.d2.0.e10",
+                      "167.d2.0.e2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "fact": {
+                  "predicate": "r_0184e3c2d1",
+                  "args": [
+                    "167.d2.0.e10",
+                    "167.d2.0.e6"
+                  ]
+                },
+                "evidence": [
+                  {
+                    "start": 2,
+                    "end": 17,
+                    "text": "167.d2.0.fact.2"
+                  }
+                ]
+              },
+              {
+                "derived": {
+                  "predicate": "r_2ab8e9bce3",
+                  "args": [
+                    "167.d2.0.e10",
+                    "167.d2.0.e2"
+                  ]
+                },
+                "rule": "induced.7f351ce42d5460e2",
+                "from": [
+                  {
+                    "predicate": "r_a56cb0e149",
+                    "args": [
+                      "167.d2.0.e5",
+                      "167.d2.0.e2"
+                    ]
+                  },
+                  {
+                    "predicate": "r_a8167fb796",
+                    "args": [
+                      "167.d2.0.e10",
+                      "167.d2.0.e5"
+                    ]
+                  }
+                ]
+              },
+              {
+                "fact": {
+                  "predicate": "r_a56cb0e149",
+                  "args": [
+                    "167.d2.0.e5",
+                    "167.d2.0.e2"
+                  ]
+                },
+                "evidence": [
+                  {
+                    "start": 1,
+                    "end": 16,
+                    "text": "167.d2.0.fact.1"
+                  }
+                ]
+              },
+              {
+                "fact": {
+                  "predicate": "r_a8167fb796",
+                  "args": [
+                    "167.d2.0.e10",
+                    "167.d2.0.e5"
+                  ]
+                },
+                "evidence": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "text": "167.d2.0.fact.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "independent_verified_scenes": [
+        "167.v2.0",
+        "167.v2.1",
+        "167.v2.2"
+      ],
+      "independent_evidence_example": {
+        "scene": "167.v2.0",
+        "context": "c_2f50f",
+        "binding": [
+          "167.v2.0.e10",
+          "167.v2.0.e6",
+          "167.v2.0.e8"
+        ],
+        "source": "167.v2.0.world",
+        "conclusion": [
+          "r_3ab54b3703",
+          "167.v2.0.e8",
+          "167.v2.0.e10"
+        ],
+        "head_truth": true
+      }
+    }
+  ],
+  "restored_chain_matches": true,
+  "counterexample_same_discovery": {
+    "id": "induced.990801890fda6908",
+    "discovery_depends_on": "induced.7f351ce42d5460e2",
+    "dependent_premises": 2,
+    "status": "refuted",
+    "independent_evidence": 7,
+    "refuting_evidence": 1
+  },
+  "deepest_unseen_proof": {
+    "id": "167.h2.1",
+    "context": "c_2f50f",
+    "target": [
+      "r_3ab54b3703",
+      "167.h2.1.e7",
+      "167.h2.1.e8"
+    ],
+    "truth": true,
+    "with_learned_rules": {
+      "supported": true,
+      "proof": [
+        {
+          "derived": {
+            "predicate": "r_3ab54b3703",
+            "args": [
+              "167.h2.1.e7",
+              "167.h2.1.e8"
+            ]
+          },
+          "rule": "induced.8aab9ae3964cf20e",
+          "from": [
+            {
+              "predicate": "r_7de7ab6326",
+              "args": [
+                "167.h2.1.e8",
+                "167.h2.1.e4"
+              ]
+            },
+            {
+              "predicate": "r_dced32e844",
+              "args": [
+                "167.h2.1.e7",
+                "167.h2.1.e4"
+              ]
+            }
+          ]
+        },
+        {
+          "fact": {
+            "predicate": "r_7de7ab6326",
+            "args": [
+              "167.h2.1.e8",
+              "167.h2.1.e4"
+            ]
+          },
+          "evidence": [
+            {
+              "start": 3,
+              "end": 51,
+              "text": "167.h2.1: r_7de7ab6326(167.h2.1.e8, 167.h2.1.e4)"
+            }
+          ]
+        },
+        {
+          "derived": {
+            "predicate": "r_dced32e844",
+            "args": [
+              "167.h2.1.e7",
+              "167.h2.1.e4"
+            ]
+          },
+          "rule": "induced.990801890fda6908",
+          "from": [
+            {
+              "predicate": "r_0184e3c2d1",
+              "args": [
+                "167.h2.1.e11",
+                "167.h2.1.e4"
+              ]
+            },
+            {
+              "predicate": "r_2ab8e9bce3",
+              "args": [
+                "167.h2.1.e11",
+                "167.h2.1.e7"
+              ]
+            }
+          ]
+        },
+        {
+          "fact": {
+            "predicate": "r_0184e3c2d1",
+            "args": [
+              "167.h2.1.e11",
+              "167.h2.1.e4"
+            ]
+          },
+          "evidence": [
+            {
+              "start": 2,
+              "end": 51,
+              "text": "167.h2.1: r_0184e3c2d1(167.h2.1.e11, 167.h2.1.e4)"
+            }
+          ]
+        },
+        {
+          "derived": {
+            "predicate": "r_2ab8e9bce3",
+            "args": [
+              "167.h2.1.e11",
+              "167.h2.1.e7"
+            ]
+          },
+          "rule": "induced.7f351ce42d5460e2",
+          "from": [
+            {
+              "predicate": "r_a56cb0e149",
+              "args": [
+                "167.h2.1.e6",
+                "167.h2.1.e7"
+              ]
+            },
+            {
+              "predicate": "r_a8167fb796",
+              "args": [
+                "167.h2.1.e11",
+                "167.h2.1.e6"
+              ]
+            }
+          ]
+        },
+        {
+          "fact": {
+            "predicate": "r_a56cb0e149",
+            "args": [
+              "167.h2.1.e6",
+              "167.h2.1.e7"
+            ]
+          },
+          "evidence": [
+            {
+              "start": 1,
+              "end": 49,
+              "text": "167.h2.1: r_a56cb0e149(167.h2.1.e6, 167.h2.1.e7)"
+            }
+          ]
+        },
+        {
+          "fact": {
+            "predicate": "r_a8167fb796",
+            "args": [
+              "167.h2.1.e11",
+              "167.h2.1.e6"
+            ]
+          },
+          "evidence": [
+            {
+              "start": 0,
+              "end": 49,
+              "text": "167.h2.1: r_a8167fb796(167.h2.1.e11, 167.h2.1.e6)"
+            }
+          ]
+        }
+      ]
+    },
+    "rule_ablation": {
+      "supported": false,
+      "proof": null
+    }
+  },
+  "fixed_view_same_probe": {
+    "id": "167.h2.1",
+    "context": "c_2f50f",
+    "target": [
+      "r_3ab54b3703",
+      "167.h2.1.e7",
+      "167.h2.1.e8"
+    ],
+    "truth": true,
+    "with_learned_rules": {
+      "supported": false,
+      "proof": null
+    },
+    "rule_ablation": {
+      "supported": false,
+      "proof": null
+    }
+  }
+}

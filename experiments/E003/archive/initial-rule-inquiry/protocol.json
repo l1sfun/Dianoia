@@ -1,0 +1,31 @@
+{
+  "sources_sha256": {
+    "symbolic_relation_baseline_study.py": "1dad050c9b657df9f489d042f8be685246ce8d038453e8ba29a70522ed65edef",
+    "symbolic_relations.py": "2b57e0b5005d881f32777f11182fac9cd6a2ac8ed8a2664e7c3ee0a96143286b",
+    "deferred_relations.py": "52c5ecd7706763298f620aa235d26b3d9cf7033a5700ab351791f742676e40a2",
+    "symbolic_rule_inquiry.py": "49f5f546fe60ff5af9189540b74b48ade809191caa081a16f9a1719d140b7c15",
+    "symbolic_rule_inquiry_study.py": "ce53ce5453994d09dad1a0dfb19064f1ab39fef95205ded8ec98c9c83e22f388",
+    "CURIOSITY-GOAL-FREE.md": "135d2c1a9f566a9f70bf6b11466aefa2a13da9af86af22f4b8187481a61bca3e"
+  },
+  "inputs_sha256": {
+    "discovery.json": "5cc29d4f2e3d747c804d295d92fdde443f54fa9bec6412d73802b9c2e9ee7ef5",
+    "validation.private.json": "afd33b6428671c569ddb0bb23b44c4edc8fd6d41f0b453273b917cd2cc6fb4c4",
+    "transfer.private.json": "7574eb9b10ea314eba331a774784c7ee62fb8ec2f3844f28f4204302f3e2ebd2",
+    "labels.private.json": "de4356c409104bd0552575c23ababb0c756ce6b4b6027b945410d8253d1eadb6"
+  },
+  "prior_baseline_sha256": "a5edc470fcd9681e78e01b5041a3c5bd78e5e17eea58d542ac628853c78df10d",
+  "seeds": [
+    149,
+    257,
+    331,
+    463,
+    577,
+    691,
+    823,
+    967
+  ],
+  "search_prior": "最多两个有共享论元的观测前提和至多三个变量。根据观测自动抽象结论，无指定谓词或目标规则。",
+  "verification": "每个作用域至少三个独立场景和六个支持实例，显式反例阻止全范围提交。证据遮蔽标为未知。",
+  "isolation": "发现器只接收匿名初始事实和单独验证器。四种环境每个种子的初始观察逐项相同。迁移答案在规则写入后读取。",
+  "setting": "有限人工合成世界。结论只限于已检验的关系与场景。"
+}

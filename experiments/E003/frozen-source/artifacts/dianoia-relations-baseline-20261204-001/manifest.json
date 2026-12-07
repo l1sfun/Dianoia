@@ -1,0 +1,74 @@
+{
+  "name": "Dianoia 三命题基线",
+  "sources_sha256": {
+    "symbolic_relations.py": "2b57e0b5005d881f32777f11182fac9cd6a2ac8ed8a2664e7c3ee0a96143286b",
+    "deferred_relations.py": "52c5ecd7706763298f620aa235d26b3d9cf7033a5700ab351791f742676e40a2",
+    "tests/test_symbolic_relations.py": "15b8579993e5bc2f6edfb3999bf5392f3ed98f14f61e5656f6a0484ac49d5cf9",
+    "symbolic_relation_baseline_study.py": "1dad050c9b657df9f489d042f8be685246ce8d038453e8ba29a70522ed65edef"
+  },
+  "dependency_sha256": {
+    "curiosity.py": "1bf5d8f56d6247a8de993a9bc86c8315a13d9226520bd4fc92214532f5317ba0",
+    "curiosity_recursive_study.py": "8032dc54d0e7dd6ae7c66070ef790f5e20e2e35d58ff4633f491d402ce527f48",
+    "textbook_grade1_natural.py": "52bdadf30dae941af1fc02cc98a7dac1ace0000d0bfeefc14eee5441e05461f2",
+    "artifacts/e001-textbook-g1-relations-20261204-001/student.checkpoint.json": "54624d8cf98e7e1e4f0f71a362654c9e73d877682845253c4f0759b77d42ae99",
+    "artifacts/e001-textbook-g1-relations-20261204-001/manifest.json": "71ddc578f420afabbb7ed9367c84e5b162d85724308d200b3efec210e9800be7"
+  },
+  "rule_inquiry_seeds": [
+    37,
+    73,
+    109,
+    151,
+    197,
+    241
+  ],
+  "abstraction_inputs": [
+    [
+      "场景连接",
+      "爷爷在家读书。奶奶在书店读书。爷爷有12本书，奶奶有7本书。",
+      "在家读书的人有多少本书？",
+      {
+        "value": 12
+      }
+    ],
+    [
+      "交换地点",
+      "爷爷在书店读书。奶奶在家读书。爷爷有12本书，奶奶有7本书。",
+      "在家读书的人有多少本书？",
+      {
+        "value": 7
+      }
+    ],
+    [
+      "场景改写",
+      "哥哥在公园读书。弟弟在学校读书。哥哥有8本书，弟弟有13本书。",
+      "在学校读书的人有多少本书？",
+      {
+        "value": 13
+      }
+    ],
+    [
+      "两个匹配人物",
+      "爷爷在家读书。奶奶在家读书。爷爷有12本书，奶奶有7本书。",
+      "在家读书的人有多少本书？",
+      {
+        "status": "ambiguous"
+      }
+    ],
+    [
+      "地点问句对照",
+      "弟弟在学校读书。哥哥在教室写字。",
+      "弟弟在哪儿读书？",
+      {
+        "value": "学校"
+      }
+    ],
+    [
+      "数量问句对照",
+      "小夏有7本书。小汪有16本书。",
+      "小汪比小夏多多少本书？",
+      {
+        "value": 9
+      }
+    ]
+  ]
+}

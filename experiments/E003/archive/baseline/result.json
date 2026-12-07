@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "composition": {
+      "status": "preliminary_supported",
+      "record": "composition.json"
+    },
+    "abstraction": {
+      "status": "unverified",
+      "record": "abstraction.json"
+    },
+    "rule-inquiry": {
+      "status": "unverified",
+      "record": "rule-inquiry.json"
+    }
+  },
+  "frozen_source_verified": true
+}

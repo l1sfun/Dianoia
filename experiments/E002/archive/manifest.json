@@ -1,0 +1,48 @@
+{
+  "stage": "II_goal_free_inquiry",
+  "seeds": [
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275
+  ],
+  "budgets": [
+    16,
+    64,
+    128
+  ],
+  "source_sha256": {
+    "curiosity.py": "1bf5d8f56d6247a8de993a9bc86c8315a13d9226520bd4fc92214532f5317ba0",
+    "curiosity_goal_free_study.py": "a262e71e20739f2b957c1dd710aa15ac2de4064bfabcdfe1b4afb24741d3e9cc"
+  },
+  "environments_sha256": "358da715a36d0d78511483a352ad7f8586990a3a510d08b95cc9aa4c280a8693",
+  "success_criteria": [
+    "no_external_learning_objective",
+    "knowledge_grounded_new_candidates",
+    "verified_changes_only",
+    "new_evidence_enables_further_candidates",
+    "exposure_ablation_confirms_dependency"
+  ],
+  "not_success_gates": [
+    "efficiency",
+    "task_accuracy",
+    "zero_redundancy",
+    "maximum_fact_count"
+  ],
+  "learner_input": "initial typed symbols and observed facts, scene=None, evidence verifier, budget only",
+  "selection_or_reward_mechanism_added": false,
+  "production_core_modified": false,
+  "limits": "engineered curiosity mechanism; synthetic behavior evidence, not subjective desire or general autonomous learning"
+}

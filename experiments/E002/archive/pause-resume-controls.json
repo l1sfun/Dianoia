@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 260,
+    "pause_status": "paused",
+    "pause_queries": 0,
+    "pause_knowledge_unchanged": true,
+    "uninterrupted_and_resumed_trace_identical": true,
+    "no_new_user_input": true,
+    "queries": 32,
+    "new_facts": 25
+  },
+  {
+    "seed": 261,
+    "pause_status": "paused",
+    "pause_queries": 0,
+    "pause_knowledge_unchanged": true,
+    "uninterrupted_and_resumed_trace_identical": true,
+    "no_new_user_input": true,
+    "queries": 32,
+    "new_facts": 12
+  },
+  {
+    "seed": 262,
+    "pause_status": "paused",
+    "pause_queries": 0,
+    "pause_knowledge_unchanged": true,
+    "uninterrupted_and_resumed_trace_identical": true,
+    "no_new_user_input": true,
+    "queries": 32,
+    "new_facts": 10
+  },
+  {
+    "seed": 263,
+    "pause_status": "paused",
+    "pause_queries": 0,
+    "pause_knowledge_unchanged": true,
+    "uninterrupted_and_resumed_trace_identical": true,
+    "no_new_user_input": true,
+    "queries": 32,
+    "new_facts": 13
+  }
+]

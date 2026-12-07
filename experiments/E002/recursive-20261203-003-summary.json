@@ -1,0 +1,204 @@
+{
+  "seeds": 11,
+  "groups": {
+    "A": {
+      "new_facts": 0,
+      "queries": 0,
+      "candidate_checks": 0,
+      "repeated_candidates": 0,
+      "elapsed_seconds": 0.0014854288892820477,
+      "scores": {
+        "fact_recall": {
+          "passed": 0,
+          "total": 63
+        },
+        "rule_reasoning": {
+          "passed": 0,
+          "total": 52
+        },
+        "unqueried_transfer": {
+          "passed": 0,
+          "total": 41
+        },
+        "unknown_controls": {
+          "passed": 22,
+          "total": 22
+        }
+      }
+    },
+    "B": {
+      "new_facts": 11,
+      "queries": 11,
+      "candidate_checks": 22,
+      "repeated_candidates": 11,
+      "elapsed_seconds": 0.005732710240408778,
+      "scores": {
+        "fact_recall": {
+          "passed": 11,
+          "total": 63
+        },
+        "rule_reasoning": {
+          "passed": 0,
+          "total": 52
+        },
+        "unqueried_transfer": {
+          "passed": 0,
+          "total": 41
+        },
+        "unknown_controls": {
+          "passed": 22,
+          "total": 22
+        }
+      }
+    },
+    "C": {
+      "new_facts": 63,
+      "queries": 74,
+      "candidate_checks": 81,
+      "repeated_candidates": 7,
+      "elapsed_seconds": 0.04193551302887499,
+      "scores": {
+        "fact_recall": {
+          "passed": 63,
+          "total": 63
+        },
+        "rule_reasoning": {
+          "passed": 52,
+          "total": 52
+        },
+        "unqueried_transfer": {
+          "passed": 41,
+          "total": 41
+        },
+        "unknown_controls": {
+          "passed": 22,
+          "total": 22
+        }
+      }
+    }
+  },
+  "C_over_B_stable_on_this_synthetic_environment": true,
+  "recursive_chain_sample": [
+    {
+      "dependency_fact_id": "learned.539ec83f7487679d",
+      "target": {
+        "kind": "relation",
+        "subject": "n001",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.539ec83f7487679d",
+            "use": "exposes_subject",
+            "referent": "n001"
+          }
+        ]
+      },
+      "resulting_facts": [
+        "learned.3f9ada67943bafd0"
+      ]
+    },
+    {
+      "dependency_fact_id": "learned.3f9ada67943bafd0",
+      "target": {
+        "kind": "relation",
+        "subject": "n010",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.3f9ada67943bafd0",
+            "use": "exposes_subject",
+            "referent": "n010"
+          }
+        ]
+      },
+      "resulting_facts": [
+        "learned.8f3721459901a1a0"
+      ]
+    },
+    {
+      "dependency_fact_id": "learned.8f3721459901a1a0",
+      "target": {
+        "kind": "relation",
+        "subject": "n022",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.8f3721459901a1a0",
+            "use": "exposes_subject",
+            "referent": "n022"
+          }
+        ]
+      },
+      "resulting_facts": [
+        "learned.2de8a1a41bbf68d8"
+      ]
+    },
+    {
+      "dependency_fact_id": "learned.2de8a1a41bbf68d8",
+      "target": {
+        "kind": "relation",
+        "subject": "n013",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.2de8a1a41bbf68d8",
+            "use": "exposes_subject",
+            "referent": "n013"
+          }
+        ]
+      },
+      "resulting_facts": [
+        "learned.e5e8cb2621b9b02a"
+      ]
+    },
+    {
+      "dependency_fact_id": "learned.e5e8cb2621b9b02a",
+      "target": {
+        "kind": "relation",
+        "subject": "n012",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.e5e8cb2621b9b02a",
+            "use": "exposes_subject",
+            "referent": "n012"
+          }
+        ]
+      },
+      "resulting_facts": [
+        "learned.dd6e6548c8240eea"
+      ]
+    },
+    {
+      "dependency_fact_id": "learned.dd6e6548c8240eea",
+      "target": {
+        "kind": "relation",
+        "subject": "n016",
+        "predicate": "NEXT",
+        "scope": {},
+        "query": "object",
+        "basis": [
+          {
+            "fact_id": "learned.dd6e6548c8240eea",
+            "use": "exposes_subject",
+            "referent": "n016"
+          }
+        ]
+      },
+      "resulting_facts": []
+    }
+  ],
+  "passed": true,
+  "world_scope": "synthetic grounded successor-chain environment",
+  "claim": "bounded compositional knowledge benefit in this constructed environment; no real-world or grade attainment proof"
+}

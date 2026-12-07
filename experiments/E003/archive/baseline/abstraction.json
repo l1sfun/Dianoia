@@ -1,0 +1,342 @@
+{
+  "status": "unverified",
+  "raw_cases": [
+    {
+      "label": "场景连接",
+      "source": "爷爷在家读书。奶奶在书店读书。爷爷有12本书，奶奶有7本书。",
+      "question": "在家读书的人有多少本书？",
+      "expected": {
+        "value": 12
+      },
+      "observed": {
+        "status": "parse_failure",
+        "reason": "unsupported_quantity_clause",
+        "evidence": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "爷爷在家读书"
+          }
+        ],
+        "route": {
+          "signal": "ordered_or_deferred_quantity",
+          "expert": "quantity_by_events",
+          "scope": "quantity",
+          "lesson": "pep.2024.g1.relation_routes.quantity",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "quantity",
+          "question_span": {
+            "start": 30,
+            "end": 42,
+            "text": "在家读书的人有多少本书？"
+          }
+        }
+      },
+      "passed": false
+    },
+    {
+      "label": "交换地点",
+      "source": "爷爷在书店读书。奶奶在家读书。爷爷有12本书，奶奶有7本书。",
+      "question": "在家读书的人有多少本书？",
+      "expected": {
+        "value": 7
+      },
+      "observed": {
+        "status": "parse_failure",
+        "reason": "unsupported_quantity_clause",
+        "evidence": [
+          {
+            "start": 0,
+            "end": 7,
+            "text": "爷爷在书店读书"
+          }
+        ],
+        "route": {
+          "signal": "ordered_or_deferred_quantity",
+          "expert": "quantity_by_events",
+          "scope": "quantity",
+          "lesson": "pep.2024.g1.relation_routes.quantity",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "quantity",
+          "question_span": {
+            "start": 30,
+            "end": 42,
+            "text": "在家读书的人有多少本书？"
+          }
+        }
+      },
+      "passed": false
+    },
+    {
+      "label": "场景改写",
+      "source": "哥哥在公园读书。弟弟在学校读书。哥哥有8本书，弟弟有13本书。",
+      "question": "在学校读书的人有多少本书？",
+      "expected": {
+        "value": 13
+      },
+      "observed": {
+        "status": "parse_failure",
+        "reason": "unsupported_quantity_clause",
+        "evidence": [
+          {
+            "start": 0,
+            "end": 7,
+            "text": "哥哥在公园读书"
+          }
+        ],
+        "route": {
+          "signal": "ordered_or_deferred_quantity",
+          "expert": "quantity_by_events",
+          "scope": "quantity",
+          "lesson": "pep.2024.g1.relation_routes.quantity",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "quantity",
+          "question_span": {
+            "start": 31,
+            "end": 44,
+            "text": "在学校读书的人有多少本书？"
+          }
+        }
+      },
+      "passed": false
+    },
+    {
+      "label": "两个匹配人物",
+      "source": "爷爷在家读书。奶奶在家读书。爷爷有12本书，奶奶有7本书。",
+      "question": "在家读书的人有多少本书？",
+      "expected": {
+        "status": "ambiguous"
+      },
+      "observed": {
+        "status": "parse_failure",
+        "reason": "unsupported_quantity_clause",
+        "evidence": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "爷爷在家读书"
+          }
+        ],
+        "route": {
+          "signal": "ordered_or_deferred_quantity",
+          "expert": "quantity_by_events",
+          "scope": "quantity",
+          "lesson": "pep.2024.g1.relation_routes.quantity",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "quantity",
+          "question_span": {
+            "start": 29,
+            "end": 41,
+            "text": "在家读书的人有多少本书？"
+          }
+        }
+      },
+      "passed": false
+    },
+    {
+      "label": "地点问句对照",
+      "source": "弟弟在学校读书。哥哥在教室写字。",
+      "question": "弟弟在哪儿读书？",
+      "expected": {
+        "value": "学校"
+      },
+      "observed": {
+        "status": "understood",
+        "value": "学校",
+        "reply": "学校。",
+        "evidence": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "弟弟在学校读书。"
+          }
+        ],
+        "unparsed": [],
+        "route": {
+          "signal": "narrated_claim",
+          "expert": "narrated_evidence",
+          "scope": "narration",
+          "lesson": "pep.2024.g1.relation_routes.scope",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "reading",
+          "question_span": {
+            "start": 16,
+            "end": 24,
+            "text": "弟弟在哪儿读书？"
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "label": "数量问句对照",
+      "source": "小夏有7本书。小汪有16本书。",
+      "question": "小汪比小夏多多少本书？",
+      "expected": {
+        "value": 9
+      },
+      "observed": {
+        "status": "understood",
+        "value": 9,
+        "unit": "本",
+        "item": "书",
+        "equation": "16-7=9",
+        "evidence": [
+          {
+            "text": "小夏有7本书",
+            "owner": "小夏",
+            "item": "书",
+            "value": 7,
+            "equation": null
+          },
+          {
+            "text": "小汪有16本书",
+            "owner": "小汪",
+            "item": "书",
+            "value": 16,
+            "equation": null
+          }
+        ],
+        "route": {
+          "signal": "quantity_comparison_query",
+          "expert": "quantity_by_comparison",
+          "scope": "quantity",
+          "lesson": "pep.2024.g1.relation_routes.quantity",
+          "learned_link": true
+        },
+        "input_analysis": {
+          "status": "understood",
+          "channel": "quantity",
+          "question_span": {
+            "start": 15,
+            "end": 26,
+            "text": "小汪比小夏多多少本书？"
+          }
+        }
+      },
+      "passed": true
+    }
+  ],
+  "kernel_calls_from_raw_entry": 0,
+  "mixed_passed": 0,
+  "mixed_total": 4,
+  "single_domain_controls_passed": 2,
+  "single_domain_controls_total": 2,
+  "existing_component_outputs": [
+    {
+      "source": {
+        "start": 0,
+        "end": 6,
+        "text": "爷爷在家读书"
+      },
+      "existing_component": {
+        "status": "understood",
+        "frame": {
+          "when": null,
+          "where": "家",
+          "negative": false,
+          "asserted": true,
+          "subject": "爷爷",
+          "referent": "L_e788b7e788b7",
+          "verb": "读",
+          "object": "书",
+          "object_terms": [
+            "书"
+          ],
+          "aspect": null,
+          "rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.intransitive"
+          ],
+          "original_activity_token": "读书",
+          "decomposition_source": "school13.textbook.reading.activity_review"
+        }
+      }
+    },
+    {
+      "source": {
+        "start": 7,
+        "end": 14,
+        "text": "奶奶在书店读书"
+      },
+      "existing_component": {
+        "status": "understood",
+        "frame": {
+          "when": null,
+          "where": "书店",
+          "negative": false,
+          "asserted": true,
+          "subject": "奶奶",
+          "referent": "L_e5a5b6e5a5b6",
+          "verb": "读",
+          "object": "书",
+          "object_terms": [
+            "书"
+          ],
+          "aspect": null,
+          "rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.intransitive"
+          ],
+          "original_activity_token": "读书",
+          "decomposition_source": "school13.textbook.reading.activity_review"
+        }
+      }
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "text": "爷爷有12本书"
+      },
+      "existing_component": {
+        "status": "understood",
+        "owner": "爷爷",
+        "count": 12,
+        "unit": "本",
+        "item": "书",
+        "evidence": "爷爷有12本书"
+      }
+    },
+    {
+      "source": {
+        "start": 23,
+        "end": 29,
+        "text": "奶奶有7本书"
+      },
+      "existing_component": {
+        "status": "understood",
+        "owner": "奶奶",
+        "count": 7,
+        "unit": "本",
+        "item": "书",
+        "evidence": "奶奶有7本书"
+      }
+    }
+  ],
+  "checkpoint": "f920dfe93a48d834fe76585ddad56c8bdcc99d7d7083abbd81de943ddb0629a5",
+  "validation_evidence_required": "原文自动产生可核对的关系、变量与作用域，跨改写保留语义，组合计算保留来源。"
+}

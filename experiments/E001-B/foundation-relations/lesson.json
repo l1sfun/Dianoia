@@ -1,0 +1,1020 @@
+{
+  "id": "e001.g1.grammar.foundation_relations",
+  "grade": 1,
+  "title": "基础认知关系及适用条件",
+  "words": [
+    {
+      "word": "互斥",
+      "canonical": "L_e4ba92e696a5",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "交集",
+      "canonical": "L_e4baa4e99b86",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "原因",
+      "canonical": "L_e58e9fe59ba0",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "反义词",
+      "canonical": "L_e58f8de4b989e8af8d",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "同义词",
+      "canonical": "L_e5908ce4b989e8af8d",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "和",
+      "canonical": "L_e5928c",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "大于",
+      "canonical": "L_e5a4a7e4ba8e",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "导致",
+      "canonical": "L_e5afbce887b4",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "小于",
+      "canonical": "L_e5b08fe4ba8e",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "属于",
+      "canonical": "L_e5b19ee4ba8e",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "相反",
+      "canonical": "L_e79bb8e58f8d",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "相同",
+      "canonical": "L_e79bb8e5908c",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "种",
+      "canonical": "L_e7a78d",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "类",
+      "canonical": "L_e7b1bb",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "组成",
+      "canonical": "L_e7bb84e68890",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "语境",
+      "canonical": "L_e8afade5a283",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "这",
+      "canonical": "L_e8bf99",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "部分",
+      "canonical": "L_e983a8e58886",
+      "pos": "particle",
+      "tags": [
+        "REL_MARKER"
+      ],
+      "aliases": [],
+      "semantics": {}
+    },
+    {
+      "word": "地点环境",
+      "canonical": "L_e59cb0e782b9e78eafe5a283",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "sense"
+      }
+    },
+    {
+      "word": "空间大小",
+      "canonical": "L_e7a9bae997b4e5a4a7e5b08f",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "sense"
+      }
+    },
+    {
+      "word": "环境声响",
+      "canonical": "L_e78eafe5a283e5a3b0e5938d",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "sense"
+      }
+    },
+    {
+      "word": "阅读动作",
+      "canonical": "L_e99885e8afbbe58aa8e4bd9c",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "sense"
+      }
+    },
+    {
+      "word": "轮子",
+      "canonical": "L_e8bdaee5ad90",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "车轴",
+      "canonical": "L_e8bda6e8bdb4",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "车轮",
+      "canonical": "L_e8bda6e8bdae",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "钢圈",
+      "canonical": "L_e992a2e59c88",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "积水",
+      "canonical": "L_e7a7afe6b0b4",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "event_concept"
+      }
+    },
+    {
+      "word": "结冰",
+      "canonical": "L_e7bb93e586b0",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "event_concept"
+      }
+    },
+    {
+      "word": "滑倒",
+      "canonical": "L_e6bb91e58092",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "event_concept"
+      }
+    },
+    {
+      "word": "愉快",
+      "canonical": "L_e68489e5bfab",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "quality"
+      }
+    },
+    {
+      "word": "开心",
+      "canonical": "L_e5bc80e5bf83",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "quality"
+      }
+    },
+    {
+      "word": "身体",
+      "canonical": "L_e8baabe4bd93",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "手指",
+      "canonical": "L_e6898be68c87",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "object"
+      }
+    },
+    {
+      "word": "身高",
+      "canonical": "L_e8baabe9ab98",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "dimension"
+      }
+    },
+    {
+      "word": "数值",
+      "canonical": "L_e695b0e580bc",
+      "pos": "noun",
+      "tags": [
+        "HEAD"
+      ],
+      "aliases": [],
+      "semantics": {
+        "type": "dimension"
+      }
+    }
+  ],
+  "policies": {
+    "e001.g1.grammar.foundation_relations": {
+      "definitions": {
+        "IsA": {
+          "meaning": "类的包含，小类的成员属于大类",
+          "roles": [
+            "下位类",
+            "上位类"
+          ],
+          "scope": "同一分类含义",
+          "limits": "不表示整体的组成部分，也不意味着同级互斥"
+        },
+        "Equivalent": {
+          "meaning": "指定义项上的等价",
+          "roles": [
+            "符号A",
+            "符号B",
+            "义项"
+          ],
+          "scope": "明确的同一义项",
+          "limits": "普通近义词不在所有语境替换，不跨义项传递"
+        },
+        "Opposite": {
+          "meaning": "指定维度或义项的对立",
+          "roles": [
+            "符号A",
+            "符号B",
+            "义项"
+          ],
+          "scope": "同一义项",
+          "limits": "对立可交换，不可沿链传递；否定不必然等于反义"
+        },
+        "PartOf": {
+          "meaning": "组成部分与整体",
+          "roles": [
+            "部分",
+            "整体"
+          ],
+          "scope": "同一固定实体组成层级",
+          "limits": "不能作为类型包含；不把暂时接触、所有权等变成组成"
+        },
+        "Disjoint": {
+          "meaning": "两个集合没有共同成员",
+          "roles": [
+            "类别A",
+            "类别B"
+          ],
+          "scope": "同一分类范围",
+          "limits": "同属一大类不构成互斥证据"
+        },
+        "Intersect": {
+          "meaning": "两个集合至少有一个共同成员",
+          "roles": [
+            "类别A",
+            "类别B"
+          ],
+          "scope": "同一分类范围",
+          "limits": "不要求交集大小已知；交集不具传递性"
+        },
+        "Greater": {
+          "meaning": "同一可比较量上的严格大于",
+          "roles": [
+            "较大者",
+            "较小者",
+            "维度"
+          ],
+          "scope": "同量纲、同维度",
+          "limits": "不同属性不能混合传递；严格大于不自反，方向不能倒置"
+        },
+        "Own": {
+          "meaning": "某主体在给定场景的拥有数量",
+          "roles": [
+            "拥有者",
+            "对象",
+            "计量基准",
+            "数量"
+          ],
+          "scope": "观察陈述的时点",
+          "limits": "拥有不是类别或组成；缺量不默认零；先后变化由既有数量状态运算处理"
+        },
+        "Cause": {
+          "meaning": "有证据指明一个事件是另一个事件的原因",
+          "roles": [
+            "原因事件",
+            "结果事件"
+          ],
+          "scope": "已说明的具体场景",
+          "limits": "先后不证明因果，不自动倒置或推出跨因果链的新直接因果"
+        },
+        "Transfer": {
+          "meaning": "实物从给予者交付到接受者",
+          "roles": [
+            "给予者",
+            "接受者",
+            "物品",
+            "计量基准",
+            "数量"
+          ],
+          "scope": "已说明的实物交付场景",
+          "limits": "双方角色独立；不据交付事实猜测初始拥有量，余额由既有数量状态运算得出"
+        }
+      },
+      "constructions": [
+        {
+          "id": "class.belongs",
+          "predicate": "IsA",
+          "pattern": [
+            "$a",
+            "属于",
+            "$b",
+            "这",
+            "一",
+            "类"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "class.belongs.short",
+          "predicate": "IsA",
+          "pattern": [
+            "$a",
+            "属于",
+            "$b"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "class.kind",
+          "predicate": "IsA",
+          "pattern": [
+            "$a",
+            "是",
+            "$b",
+            "的",
+            "一",
+            "种"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "class.denial",
+          "predicate": "IsA",
+          "pattern": [
+            "$a",
+            "不",
+            "属于",
+            "$b"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ],
+          "negative": true
+        },
+        {
+          "id": "equivalence",
+          "predicate": "Equivalent",
+          "pattern": [
+            "在",
+            "$sense",
+            "语境",
+            "中",
+            "，",
+            "$a",
+            "和",
+            "$b",
+            "意思",
+            "相同"
+          ],
+          "slots": {
+            "a": "lexeme",
+            "b": "lexeme",
+            "sense": "sense"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "$sense"
+          ]
+        },
+        {
+          "id": "equivalence.question",
+          "predicate": "Equivalent",
+          "pattern": [
+            "在",
+            "$sense",
+            "语境",
+            "中",
+            "，",
+            "$a",
+            "的",
+            "同义词",
+            "是",
+            "$b"
+          ],
+          "slots": {
+            "a": "lexeme",
+            "b": "lexeme",
+            "sense": "sense"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "$sense"
+          ],
+          "query_only": true,
+          "query_distinct": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        {
+          "id": "opposite",
+          "predicate": "Opposite",
+          "pattern": [
+            "在",
+            "$sense",
+            "语境",
+            "中",
+            "，",
+            "$a",
+            "和",
+            "$b",
+            "意思",
+            "相反"
+          ],
+          "slots": {
+            "a": "lexeme",
+            "b": "lexeme",
+            "sense": "sense"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "$sense"
+          ]
+        },
+        {
+          "id": "opposite.question",
+          "predicate": "Opposite",
+          "pattern": [
+            "在",
+            "$sense",
+            "语境",
+            "中",
+            "，",
+            "$a",
+            "的",
+            "反义词",
+            "是",
+            "$b"
+          ],
+          "slots": {
+            "a": "lexeme",
+            "b": "lexeme",
+            "sense": "sense"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "$sense"
+          ],
+          "query_only": true
+        },
+        {
+          "id": "component",
+          "predicate": "PartOf",
+          "pattern": [
+            "$a",
+            "是",
+            "$b",
+            "的",
+            "组成",
+            "部分"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "component.short",
+          "predicate": "PartOf",
+          "pattern": [
+            "$a",
+            "属于",
+            "$b",
+            "的",
+            "组成",
+            "部分"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "disjoint",
+          "predicate": "Disjoint",
+          "pattern": [
+            "$a",
+            "和",
+            "$b",
+            "互斥"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "overlap",
+          "predicate": "Intersect",
+          "pattern": [
+            "$a",
+            "和",
+            "$b",
+            "有",
+            "交集"
+          ],
+          "slots": {
+            "a": "concept",
+            "b": "concept"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "height",
+          "predicate": "Greater",
+          "pattern": [
+            "$a",
+            "比",
+            "$b",
+            "高"
+          ],
+          "slots": {
+            "a": "person",
+            "b": "person"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "身高"
+          ]
+        },
+        {
+          "id": "height.reverse",
+          "predicate": "Greater",
+          "pattern": [
+            "$a",
+            "比",
+            "$b",
+            "矮"
+          ],
+          "slots": {
+            "a": "person",
+            "b": "person"
+          },
+          "args": [
+            "$b",
+            "$a",
+            "身高"
+          ]
+        },
+        {
+          "id": "number.compare",
+          "predicate": "Greater",
+          "pattern": [
+            "$a",
+            "大于",
+            "$b"
+          ],
+          "slots": {
+            "a": "number",
+            "b": "number"
+          },
+          "args": [
+            "$a",
+            "$b",
+            "数值"
+          ]
+        },
+        {
+          "id": "number.reverse",
+          "predicate": "Greater",
+          "pattern": [
+            "$a",
+            "小于",
+            "$b"
+          ],
+          "slots": {
+            "a": "number",
+            "b": "number"
+          },
+          "args": [
+            "$b",
+            "$a",
+            "数值"
+          ]
+        },
+        {
+          "id": "own",
+          "predicate": "Own",
+          "pattern": [
+            "$p",
+            "有",
+            "$n",
+            "$unit",
+            "$object"
+          ],
+          "slots": {
+            "p": "person",
+            "n": "number",
+            "unit": "unit",
+            "object": "entity"
+          },
+          "args": [
+            "$p",
+            "$object",
+            "$basis",
+            "$n"
+          ]
+        },
+        {
+          "id": "cause",
+          "predicate": "Cause",
+          "pattern": [
+            "$a",
+            "导致",
+            "$b"
+          ],
+          "slots": {
+            "a": "event",
+            "b": "event"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "cause.because",
+          "predicate": "Cause",
+          "pattern": [
+            "因为",
+            "$a",
+            "，",
+            "所以",
+            "$b"
+          ],
+          "slots": {
+            "a": "event",
+            "b": "event"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ]
+        },
+        {
+          "id": "cause.question",
+          "predicate": "Cause",
+          "pattern": [
+            "$b",
+            "的",
+            "原因",
+            "是",
+            "$a"
+          ],
+          "slots": {
+            "a": "event",
+            "b": "event"
+          },
+          "args": [
+            "$a",
+            "$b"
+          ],
+          "query_only": true
+        },
+        {
+          "id": "transfer",
+          "predicate": "Transfer",
+          "pattern": [
+            "$p",
+            "$v",
+            "$r",
+            "$n",
+            "$unit",
+            "$object"
+          ],
+          "slots": {
+            "p": "person",
+            "n": "number",
+            "unit": "unit",
+            "object": "entity",
+            "r": "person",
+            "v": "transfer"
+          },
+          "args": [
+            "$p",
+            "$r",
+            "$object",
+            "$basis",
+            "$n"
+          ]
+        },
+        {
+          "id": "transfer.ba",
+          "predicate": "Transfer",
+          "pattern": [
+            "$p",
+            "把",
+            "$n",
+            "$unit",
+            "$object",
+            "$v",
+            "了",
+            "$r"
+          ],
+          "slots": {
+            "p": "person",
+            "n": "number",
+            "unit": "unit",
+            "object": "entity",
+            "r": "person",
+            "v": "transfer"
+          },
+          "args": [
+            "$p",
+            "$r",
+            "$object",
+            "$basis",
+            "$n"
+          ]
+        }
+      ],
+      "query_join": "，并且",
+      "senses": [
+        "地点环境",
+        "空间大小",
+        "环境声响",
+        "阅读动作",
+        "心情"
+      ],
+      "question_words": {
+        "person": [
+          "谁"
+        ],
+        "concept": [
+          "什么"
+        ],
+        "lexeme": [
+          "什么"
+        ],
+        "event": [
+          "什么"
+        ],
+        "number": [
+          "多少"
+        ]
+      },
+      "strict": [
+        "Greater",
+        "PartOf"
+      ],
+      "functional_keys": {
+        "Own": [
+          0,
+          1,
+          2
+        ]
+      },
+      "qualified_relations": {
+        "Transfer": {
+          "slot": "v",
+          "general": "给",
+          "predicate": "TransferBy"
+        }
+      },
+      "incompatible": {
+        "Disjoint": "Intersect",
+        "Intersect": "Disjoint",
+        "Equivalent": "Opposite",
+        "Opposite": "Equivalent"
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "homework": [
+    {
+      "action": "approve",
+      "response": "explain_context",
+      "explanation": "碗作为容器符合清洗对象。客厅不是通常清洗餐具的场所，但如果场景提供清洗用具和水，可以成立；不能将此表达当作常规家庭活动事实。",
+      "conditions": [
+        "场所有合适的清洗条件"
+      ],
+      "reuse": "independent_hypothetical",
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "conditional",
+        "fact": "not_asserted"
+      },
+      "basis": [
+        {
+          "kind": "imitation_homework",
+          "lesson": "e001.g1.grammar.symbol_samples_20261207.round5",
+          "model": "小禾在厨房清洗了饭盒。",
+          "candidate": "安安在客厅清洗了碗。",
+          "changes": [
+            {
+              "from": "小禾",
+              "to": "安安",
+              "roles": [
+                "subject"
+              ]
+            },
+            {
+              "from": "厨房",
+              "to": "客厅",
+              "roles": [
+                "location"
+              ],
+              "shared_learned_categories": [
+                "日常场所"
+              ]
+            },
+            {
+              "from": "饭盒",
+              "to": "碗",
+              "roles": [
+                "object"
+              ],
+              "shared_learned_categories": [
+                "容器"
+              ]
+            }
+          ],
+          "model_rules": [
+            "pep.2024.g1.chinese.upper.event_subject",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.at",
+            "pep.2024.g1.chinese.upper.reading.valid_place",
+            "pep.2024.g1.chinese.upper.entity",
+            "pep.2024.g1.chinese.upper.reading.transitive_change",
+            "pep.2024.g1.chinese.upper.entity"
+          ]
+        }
+      ],
+      "candidate_id": "bc681032d6e8c0e938766898f8b5d193c60f749dd00fe812d0e6e3da2c3ca848",
+      "kind": "language_application"
+    }
+  ],
+  "inquiry": [
+    {
+      "action": "approve",
+      "response": "explain_context",
+      "explanation": "饭盒可清洗，卧室是居住场所；二者语法关系成立。现实中清洗多在厨房等场所，卧室若有适当清洗条件仍是可能场景，保留条件，不因与原句厨房不同而否定。",
+      "conditions": [
+        "场所有合适的清洗条件"
+      ],
+      "reuse": "independent_hypothetical",
+      "evaluation": {
+        "expression": "valid",
+        "meaning": "conditional",
+        "fact": "not_asserted"
+      },
+      "teacher": "Codex（E001-B 本轮语文教师）",
+      "basis": [
+        {
+          "kind": "teacher_review_of_inquiry",
+          "round": 5,
+          "source": "小禾在厨房清洗了饭盒。",
+          "candidate": "小禾在卧室清洗了饭盒。",
+          "origin": {
+            "input": "小禾在厨房清洗了饭盒。",
+            "use": "ordinary_classroom"
+          }
+        }
+      ],
+      "candidate_id": "cec8aade89fe6bb227005492350ba79720d382be49b570fbc7d192bc9758ec94",
+      "kind": "language_application"
+    }
+  ]
+}

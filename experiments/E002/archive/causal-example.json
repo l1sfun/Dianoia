@@ -1,0 +1,70 @@
+{
+  "seed": 260,
+  "dependency_fact": {
+    "kind": "relation",
+    "subject": "s021",
+    "predicate": "r001",
+    "scope": {},
+    "object": "s017",
+    "polarity": true,
+    "evidence": [
+      {
+        "kind": "observation",
+        "source_id": "synthetic-query-2",
+        "claim": {
+          "subject": "s021",
+          "predicate": "r001",
+          "scope": {},
+          "polarity": true,
+          "object": "s017"
+        }
+      }
+    ],
+    "id": "learned.e546340e35d9ef40"
+  },
+  "next_candidate": {
+    "kind": "relation",
+    "subject": "s017",
+    "predicate": "r001",
+    "scope": {},
+    "query": "object",
+    "basis": [
+      {
+        "fact_id": "learned.e546340e35d9ef40",
+        "use": "exposes_subject",
+        "referent": "s017"
+      }
+    ]
+  },
+  "committed_next": [
+    {
+      "kind": "relation",
+      "subject": "s017",
+      "predicate": "r001",
+      "scope": {},
+      "object": "s014",
+      "polarity": true,
+      "evidence": [
+        {
+          "kind": "observation",
+          "source_id": "synthetic-query-3",
+          "claim": {
+            "subject": "s017",
+            "predicate": "r001",
+            "scope": {},
+            "polarity": true,
+            "object": "s014"
+          }
+        }
+      ],
+      "id": "learned.d9488c4669bde42b"
+    }
+  ],
+  "ablation": {
+    "removed_exposure_facts": [
+      "learned.e546340e35d9ef40"
+    ],
+    "candidate_disappears": true,
+    "initial_observations_untouched": true
+  }
+}
