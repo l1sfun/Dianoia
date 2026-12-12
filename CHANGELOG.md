@@ -1,5 +1,10 @@
 # Changelog
 
+## 12 December 2026
+
+- Published E001-B-04 with teacher-guided relation induction, three transfer checks and four boundary controls.
+- Recorded an assisted replay of Rui'an paper item 19 and a two-turn classroom dialogue about an unfamiliar name. The report preserves the original wording's construction gap.
+
 ## Research Preview — December 2026
 
 - Repositioned Dianoia as an experimental cognitive architecture: **From Symbols to Cognition**.

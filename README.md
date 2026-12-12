@@ -5,6 +5,8 @@
 
 [中文说明](README.zh-CN.md) · [Philosophy](PHILOSOPHY.md) · [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Research index](research/README.md) · [Experiments](experiments/README.md)
 
+**12 December research update.** Caddie induced a same-batch quantity rule from two teacher demonstrations. It solved three controlled transfer items and kept four boundary cases unresolved. With a teacher restatement it solved Rui'an paper item 19. The original wording still produced a construction gap. [Study report](reports/E001-B-04-2026-12-12-zh.md) · [Evidence](experiments/E001-B/open-classroom-relation/evidence.json) · [Official website](https://l1sfun.com/dianoia/e001-b-04/)
+
 Most contemporary AI systems acquire capabilities through large-scale parameter optimization. Dianoia explores a different question:
 
 > Can cognitive capabilities emerge through the continuous acquisition, organization, and operation of symbols, relations, and rules?

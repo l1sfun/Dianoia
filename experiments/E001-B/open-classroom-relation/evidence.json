@@ -1,0 +1,537 @@
+{
+  "experiment": "E001-B-04",
+  "date": "2026-12-12",
+  "design": "Teacher-guided induction, controlled transfer, and a single assisted external-paper item.",
+  "teacher_explanation": "在同一个时点，同一批任务的物品分成已经完成和还没完成的两部分。两部分没有重叠且没有遗漏，使用相同的计量口径。全部的数量等于这两部分的和。",
+  "demonstrations": [
+    {
+      "text": "小禾要洗的是同一批杯子。小禾已经洗了12个杯子。小禾还有7个杯子没洗。小禾要洗19个杯子。",
+      "equation": "12+7=19",
+      "parsed": [
+        {
+          "predicate": "EventSameBatch",
+          "args": [
+            "小禾",
+            "洗",
+            "杯子"
+          ]
+        },
+        {
+          "predicate": "EventDone",
+          "args": [
+            "小禾",
+            "洗",
+            "杯子",
+            "individual",
+            12
+          ]
+        },
+        {
+          "predicate": "EventPending",
+          "args": [
+            "小禾",
+            "洗",
+            "杯子",
+            "individual",
+            7
+          ]
+        },
+        {
+          "predicate": "CalcAdd",
+          "args": [
+            12,
+            7,
+            19
+          ]
+        },
+        {
+          "predicate": "EventTarget",
+          "args": [
+            "小禾",
+            "洗",
+            "杯子",
+            "individual",
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "text": "宁宁要读的是同一批故事书。宁宁已经读了8本故事书。宁宁还有2本故事书没读。宁宁要读10本故事书。",
+      "equation": "8+2=10",
+      "parsed": [
+        {
+          "predicate": "EventSameBatch",
+          "args": [
+            "宁宁",
+            "读",
+            "故事书"
+          ]
+        },
+        {
+          "predicate": "EventDone",
+          "args": [
+            "宁宁",
+            "读",
+            "故事书",
+            "individual",
+            8
+          ]
+        },
+        {
+          "predicate": "EventPending",
+          "args": [
+            "宁宁",
+            "读",
+            "故事书",
+            "individual",
+            2
+          ]
+        },
+        {
+          "predicate": "CalcAdd",
+          "args": [
+            8,
+            2,
+            10
+          ]
+        },
+        {
+          "predicate": "EventTarget",
+          "args": [
+            "宁宁",
+            "读",
+            "故事书",
+            "individual",
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "input": "安安要洗的是同一批杯子。安安已经洗了5个杯子。安安还有8个杯子没洗。安安要洗多少个杯子？",
+      "equivalent_teacher_target": {
+        "predicate": "EventTarget",
+        "args": [
+          "安安",
+          "洗",
+          "杯子",
+          "individual",
+          13
+        ]
+      },
+      "outcome": {
+        "status": "understood",
+        "answer": 13,
+        "reason": null,
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "input": "小禾要卖的是同一批苹果。小禾已经卖了5个苹果。小禾还有4个苹果没卖。小禾要卖多少个苹果？",
+      "equivalent_teacher_target": {
+        "predicate": "EventTarget",
+        "args": [
+          "小禾",
+          "卖",
+          "苹果",
+          "individual",
+          9
+        ]
+      },
+      "outcome": {
+        "status": "understood",
+        "answer": 9,
+        "reason": null,
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    }
+  ],
+  "approved_rule": {
+    "body": [
+      [
+        "EventDone",
+        [
+          3,
+          4,
+          5,
+          6,
+          0
+        ]
+      ],
+      [
+        "EventPending",
+        [
+          3,
+          4,
+          5,
+          6,
+          1
+        ]
+      ],
+      [
+        "EventSameBatch",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        "CalcAdd",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    ],
+    "head": [
+      "EventTarget",
+      [
+        3,
+        4,
+        5,
+        6,
+        2
+      ]
+    ],
+    "id": "induced.85674012e8c0e377"
+  },
+  "transfer": [
+    {
+      "case": "new_read",
+      "input": "弟弟要读的是同一批书。弟弟已经读了8本书。弟弟还有6本书没读。弟弟要读多少本书？",
+      "expected": 14,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "understood",
+        "answer": 14,
+        "reason": null,
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "new_sell",
+      "input": "宁宁要卖的是同一批苹果。宁宁已经卖了6个苹果。宁宁还有11个苹果没卖。宁宁要卖多少个苹果？",
+      "expected": 17,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "understood",
+        "answer": 17,
+        "reason": null,
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "reordered",
+      "input": "安安要洗的是同一批杯子。安安还有12个杯子没洗。安安已经洗了7个杯子。安安要洗多少个杯子？",
+      "expected": 19,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "understood",
+        "answer": 19,
+        "reason": null,
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "no_batch",
+      "input": "宁宁已经读了6本故事书。宁宁还有5本故事书没读。宁宁要读多少本故事书？",
+      "expected": null,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "different_actor",
+      "input": "宁宁要读的是同一批故事书。宁宁已经读了6本故事书。小禾还有5本故事书没读。宁宁要读多少本故事书？",
+      "expected": null,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "different_object",
+      "input": "宁宁要读的是同一批故事书。宁宁已经读了6本故事书。宁宁还有5本绘本没读。宁宁要读多少本故事书？",
+      "expected": null,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    },
+    {
+      "case": "missing_part",
+      "input": "宁宁要读的是同一批故事书。宁宁已经读了6本故事书。宁宁要读多少本故事书？",
+      "expected": null,
+      "without_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      },
+      "with_rule": {
+        "status": "pending_binding",
+        "answer": null,
+        "reason": "no_supported_binding",
+        "epistemic_scope": null,
+        "follow_up": null
+      }
+    }
+  ],
+  "external_item": {
+    "source": "https://www.xxsj.org/sjdetail/97392.html",
+    "item": "19",
+    "prior_raw": {
+      "status": "syntax_or_semantic_gap",
+      "answer": null,
+      "reason": null,
+      "epistemic_scope": null,
+      "follow_up": null
+    },
+    "teacher_clarifications": [
+      "萝卜属于蔬菜这一类。",
+      "萝卜的计数单位是根（个体本类）。",
+      "摊主属于人物这一类。"
+    ],
+    "teacher_restatement": "摊主要卖的是同一批萝卜。摊主已经卖了30根萝卜。摊主还有15根萝卜没卖。摊主要卖多少根萝卜？",
+    "assisted": {
+      "status": "understood",
+      "answer": 45,
+      "reason": null,
+      "epistemic_scope": null,
+      "follow_up": null
+    },
+    "assisted_equations": [
+      "30+15=45"
+    ],
+    "proof": [
+      {
+        "derived": {
+          "predicate": "EventTarget",
+          "args": [
+            "摊主",
+            "卖",
+            "萝卜",
+            "individual",
+            45
+          ]
+        },
+        "rule": "induced.85674012e8c0e377",
+        "from": [
+          {
+            "predicate": "EventDone",
+            "args": [
+              "摊主",
+              "卖",
+              "萝卜",
+              "individual",
+              30
+            ]
+          },
+          {
+            "predicate": "EventPending",
+            "args": [
+              "摊主",
+              "卖",
+              "萝卜",
+              "individual",
+              15
+            ]
+          },
+          {
+            "predicate": "EventSameBatch",
+            "args": [
+              "摊主",
+              "卖",
+              "萝卜"
+            ]
+          },
+          {
+            "predicate": "CalcAdd",
+            "args": [
+              30,
+              15,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "fact": {
+          "predicate": "EventDone",
+          "args": [
+            "摊主",
+            "卖",
+            "萝卜",
+            "individual",
+            30
+          ]
+        },
+        "evidence": [
+          {
+            "start": 12,
+            "end": 23,
+            "text": "摊主已经卖了30根萝卜"
+          }
+        ]
+      },
+      {
+        "fact": {
+          "predicate": "EventPending",
+          "args": [
+            "摊主",
+            "卖",
+            "萝卜",
+            "individual",
+            15
+          ]
+        },
+        "evidence": [
+          {
+            "start": 24,
+            "end": 35,
+            "text": "摊主还有15根萝卜没卖"
+          }
+        ]
+      },
+      {
+        "fact": {
+          "predicate": "EventSameBatch",
+          "args": [
+            "摊主",
+            "卖",
+            "萝卜"
+          ]
+        },
+        "evidence": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "摊主要卖的是同一批萝卜"
+          }
+        ]
+      },
+      {
+        "computed": {
+          "predicate": "CalcAdd",
+          "args": [
+            30,
+            15,
+            45
+          ]
+        },
+        "operator": "add",
+        "source": "learned_operator_registry"
+      }
+    ],
+    "without_rule": {
+      "status": "pending_binding",
+      "answer": null,
+      "reason": "no_supported_binding",
+      "epistemic_scope": null,
+      "follow_up": null
+    },
+    "raw_after_feedback": {
+      "status": "syntax_or_semantic_gap",
+      "answer": null,
+      "reason": null,
+      "epistemic_scope": null,
+      "follow_up": null
+    }
+  },
+  "speculation": {
+    "input": "缇洛要读的是同一批故事书。缇洛已经读了6本故事书。缇洛还有5本故事书没读。缇洛要读多少本故事书？",
+    "without_action": {
+      "status": "vocabulary_gap",
+      "answer": null,
+      "reason": null,
+      "epistemic_scope": null,
+      "follow_up": "「缇洛」是什么意思？"
+    },
+    "tentative": {
+      "status": "conditional_understood",
+      "answer": 11,
+      "reason": null,
+      "epistemic_scope": null,
+      "follow_up": "缇洛属于人物这一类吗？"
+    },
+    "teacher_reply": "缇洛属于人物这一类。",
+    "revised": {
+      "status": "understood",
+      "answer": 11,
+      "reason": null,
+      "epistemic_scope": "teacher_verified_local_types",
+      "follow_up": "缇洛的身份是职业身份吗？"
+    },
+    "next_teacher_reply": "题目没有提供缇洛的职业身份。",
+    "next_teacher_verdict": "unknown_preserved",
+    "final": {
+      "status": "understood",
+      "answer": 11,
+      "reason": null,
+      "epistemic_scope": "teacher_verified_local_types",
+      "follow_up": null
+    }
+  },
+  "cold_reload_student_sha256": "f69618ce67e32e6a1b89984901528173735d9e90558932864dcfd8e302db1c21",
+  "source_trace_sha256": "1bcd5a110ec6e5f7e553428dd1da493c73175363eb05753a234c195eaaf6a203"
+}

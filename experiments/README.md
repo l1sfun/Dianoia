@@ -7,6 +7,7 @@ The Research Preview contains selected archived outputs and a runnable subset of
 - [Inclusion and quantity inheritance](E001-B/inclusion/result.json)
 - [Foundational relations](E001-B/foundation-relations/result.json)
 - [Five rounds of symbolic samples](E001-B/symbol-samples/result.json)
+- [Same-batch relation induction and classroom dialogue](E001-B/open-classroom-relation/evidence.json). Includes the approved rule, original experimental examples, rule removal and the assisted replay of item 19.
 
 The selected records include teacher input, relation candidates, review decisions, exact language questions, student output, proof traces, and homework. They are original teaching examples. The underlying full classroom runtime and teacher database are not bundled in this preview, so these records support audit of the observed cases rather than a claim that the complete classroom can be reconstructed from this repository alone.
 

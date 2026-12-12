@@ -4,6 +4,8 @@
 
 [English](README.md) · [研究理念](PHILOSOPHY.md) · [架构](ARCHITECTURE.md) · [研究路线](ROADMAP.md) · [实验](experiments/README.md)
 
+**12 月 12 日研究更新。** Caddie 从教师例句归纳同批数量规则，完成三道受控迁移题，四道边界题保留未决。瑞安卷第 19 题经教师改述后算出 45 根，原文仍有构式解析缺口。[实验报告](reports/E001-B-04-2026-12-12-zh.md) · [实验轨迹](experiments/E001-B/open-classroom-relation/evidence.json) · [官网](https://l1sfun.com/dianoia/e001-b-04/)
+
 Dianoia 探索认知能力能否通过符号、关系、规则、教学和自主求知逐步建立。Caddie 是用于开展这一研究的实验学生，而不是由大语言模型驱动的 Agent 框架。
 
 ## 从失败开始

@@ -1,5 +1,7 @@
 # E001-B — Human Basic Education
 
+**12 December update.** The open classroom added a quantity rule from two teacher demonstrations and two independent validation examples. Three controlled transfer items were answered correctly and four missing-condition cases stayed unresolved. The student also used a provisional identity in calculation, asked the teacher for confirmation and recalculated. A teacher restatement enabled an answer to Rui'an paper item 19, while the original wording still produced a construction gap. [Report](../../reports/E001-B-04-2026-12-12-zh.md) · [Evidence](../../experiments/E001-B/open-classroom-relation/evidence.json)
+
 **Research question:** Can human foundational language education help the student construct and combine relationships rather than simply memorize symbolic facts?
 
 A 4 December external-paper Grade 1 trial exposed language-to-quantity binding failures. Mathematics calculation scored 24/24 while word problems scored 0/26. The student was not promoted. See the [trial record](../../benchmarks/E001-B-2026-12-04-grade1-trial.json).
